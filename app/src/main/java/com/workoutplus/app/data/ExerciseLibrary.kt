@@ -30,17 +30,19 @@ class ExerciseLibrary @Inject constructor(
         scope.launch { ensureSeeded() }
     }
 
-    /** Inserts the 57 built-in movements exactly once. */
+    /** Inserts/updates the built-in movements. Bumped when the catalogue changes. */
     suspend fun ensureSeeded() {
-        if (prefs.getBoolean("librarySeeded", false)) return
-        if (dao.count() == 0) {
-            // Keep only images that are actually bundled, so no slide is broken.
-            val seed = ExerciseCatalog.seed().map { item ->
-                item.copy(imageURLs = item.urls().filter { bundled(it) }.joinToString(","))
-            }
-            dao.insertAll(seed)
+        if (prefs.getInt("librarySeedVersion", 0) >= SEED_VERSION) return
+        // Keep only images that are actually bundled, so no slide is broken.
+        val seed = ExerciseCatalog.seed().map { item ->
+            item.copy(imageURLs = item.urls().filter { bundled(it) }.joinToString(","))
         }
-        prefs.edit().putBoolean("librarySeeded", true).apply()
+        val seedIds = seed.map { it.id }.toSet()
+        // Drop built-in entries that were renamed/removed, keeping custom ones.
+        dao.getAll().filter { it.seeded && it.id !in seedIds }.forEach { dao.delete(it) }
+        // REPLACE by id: refreshes built-in entries while leaving custom ones alone.
+        dao.insertAll(seed)
+        prefs.edit().putInt("librarySeedVersion", SEED_VERSION).apply()
     }
 
     private fun bundled(url: String): Boolean {
@@ -61,6 +63,11 @@ class ExerciseLibrary @Inject constructor(
     suspend fun delete(item: LibraryExercise) = dao.delete(item)
     suspend fun get(id: String): LibraryExercise? = dao.get(id)
     suspend fun all(): List<LibraryExercise> = dao.getAll()
+
+    companion object {
+        /** Increment whenever ExerciseCatalog changes so devices re-seed. */
+        private const val SEED_VERSION = 3
+    }
 }
 
 /** Builds a plan exercise from a library entry, carrying both languages. */
