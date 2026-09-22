@@ -114,6 +114,47 @@ class PlanStore @Inject constructor(@ApplicationContext context: Context) {
         save()
     }
 
+    /** Creates an editable plan with the given number of empty days. */
+    fun createPlan(name: String, days: Int = 3): Plan {
+        val id = "plan-" + java.util.UUID.randomUUID()
+        val labels = listOf("A", "B", "C", "D", "E", "F")
+        val workouts = labels.take(days.coerceIn(1, 6)).map { label ->
+            com.workoutplus.app.domain.model.Workout(
+                id = label,
+                name = "Workout $label",
+                focus = "",
+                exercises = emptyList()
+            )
+        }
+        val plan = Plan(
+            id = id,
+            name = name.ifBlank { "My Plan" },
+            summary = "",
+            daysPerWeek = workouts.size,
+            rotation = workouts.map { it.id },
+            workouts = workouts
+        )
+        _plans.value = _plans.value + plan
+        setActivePlanID(plan.id)
+        save()
+        return plan
+    }
+
+    /** Replaces a plan (by id) with an edited copy and persists it. */
+    fun updatePlan(plan: Plan) {
+        val current = _plans.value.toMutableList()
+        val idx = current.indexOfFirst { it.id == plan.id }
+        val clean = plan.copy(
+            daysPerWeek = plan.workouts.size,
+            rotation = plan.workouts.map { it.id }
+        )
+        if (idx >= 0) current[idx] = clean else current.add(clean)
+        _plans.value = current
+        save()
+    }
+
+    fun planById(id: String): Plan? = _plans.value.firstOrNull { it.id == id }
+
     fun planContaining(workoutID: String): Plan? =
         _plans.value.firstOrNull { p -> p.workouts.any { it.id == workoutID } }
 

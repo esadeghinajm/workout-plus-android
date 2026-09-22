@@ -390,4 +390,21 @@
     <string name="library_category">دسته</string>
     <string name="library_delete_confirm">این حرکت حذف شود؟</string>
     <string name="library_name_required">نام لازم است</string>
+    <string name="plan_new">برنامه جدید</string>
+    <string name="plan_name">نام برنامه</string>
+    <string name="plan_add_day">افزودن روز</string>
+    <string name="plan_delete_day">حذف روز</string>
+    <string name="plan_rename">تغییر نام</string>
+    <string name="plan_add_exercise">افزودن حرکت</string>
+    <string name="plan_remove_exercise">حذف</string>
+    <string name="plan_move_up">بالا</string>
+    <string name="plan_move_down">پایین</string>
+    <string name="plan_exercise_settings">تنظیمات حرکت</string>
+    <string name="plan_day_name">نام روز</string>
+    <string name="plan_no_exercises">هنوز حرکتی ندارد</string>
+    <string name="plan_max_days">هر برنامه حداکثر ۶ روز می‌تواند باشد</string>
+    <string name="plan_delete_confirm">این برنامه حذف شود؟</string>
+    <string name="plan_edit_days">ویرایش روزها</string>
+    <string name="plan_activate">فعال کن</string>
+    <string name="plan_active">فعال</string>
 </resources>

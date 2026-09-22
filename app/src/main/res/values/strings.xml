@@ -390,4 +390,21 @@
     <string name="library_category">Category</string>
     <string name="library_delete_confirm">Delete this exercise?</string>
     <string name="library_name_required">A name is required</string>
+    <string name="plan_new">New plan</string>
+    <string name="plan_name">Plan name</string>
+    <string name="plan_add_day">Add day</string>
+    <string name="plan_delete_day">Delete day</string>
+    <string name="plan_rename">Rename</string>
+    <string name="plan_add_exercise">Add exercise</string>
+    <string name="plan_remove_exercise">Remove</string>
+    <string name="plan_move_up">Move up</string>
+    <string name="plan_move_down">Move down</string>
+    <string name="plan_exercise_settings">Exercise settings</string>
+    <string name="plan_day_name">Day name</string>
+    <string name="plan_no_exercises">No exercises yet</string>
+    <string name="plan_max_days">A plan can have at most 6 days</string>
+    <string name="plan_delete_confirm">Delete this plan?</string>
+    <string name="plan_edit_days">Edit days</string>
+    <string name="plan_activate">Make active</string>
+    <string name="plan_active">Active</string>
 </resources>

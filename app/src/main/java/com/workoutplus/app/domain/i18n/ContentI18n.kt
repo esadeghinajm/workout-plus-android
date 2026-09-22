@@ -278,8 +278,11 @@ object ContentI18n {
     fun planSummary(plan: Plan): String =
         if (isFa && plan.id == "full-body-3day") faPlanSummary else plan.summary
 
-    fun workoutName(workout: Workout): String =
-        if (isFa) faWorkouts[workout.id]?.first ?: workout.name else workout.name
+    fun workoutName(workout: Workout): String {
+        if (!isFa) return workout.name
+        val isDefault = workout.name.isBlank() || workout.name == "Workout ${workout.id}"
+        return if (isDefault) "تمرین ${workout.id}" else workout.name
+    }
 
     fun workoutFocus(workout: Workout): String =
         if (isFa) faWorkouts[workout.id]?.second ?: workout.focus else workout.focus
@@ -328,11 +331,11 @@ fun localizeCategory(tag: String): String = ContentI18n.category(tag)
 fun localizeExerciseName(name: String): String = ContentI18n.exerciseName(name)
 
 /** A workout name as stored on logged history (keeps the A/B/C label). */
-fun localizeWorkoutName(workoutID: String, fallback: String): String =
-    if (ContentI18n.isFa) {
-        val label = workoutID.ifEmpty { fallback }
-        "تمرین $label"
-    } else fallback
+fun localizeWorkoutName(workoutID: String, fallback: String): String {
+    if (!ContentI18n.isFa) return fallback
+    val isDefault = fallback.isBlank() || fallback == "Workout $workoutID"
+    return if (isDefault) "تمرین ${workoutID.ifEmpty { fallback }}" else fallback
+}
 
 fun localizeDigits(s: String): String = ContentI18n.digits(s)
 

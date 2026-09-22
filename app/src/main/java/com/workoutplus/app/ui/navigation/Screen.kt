@@ -35,4 +35,12 @@ sealed class Screen(val route: String) {
         fun create(id: String) = "library_edit/${Uri.encode(id)}"
         const val NEW = "__new__"
     }
+
+    data object PlanBuilder : Screen("plan/{planId}") {
+        fun create(planId: String) = "plan/${Uri.encode(planId)}"
+    }
+
+    data object DayEditor : Screen("plan/{planId}/day/{dayId}") {
+        fun create(planId: String, dayId: String) = "plan/${Uri.encode(planId)}/day/${Uri.encode(dayId)}"
+    }
 }

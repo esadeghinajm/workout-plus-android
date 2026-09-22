@@ -9,6 +9,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
 import com.workoutplus.app.ui.AppViewModel
 import com.workoutplus.app.ui.screens.BodyScreen
+import com.workoutplus.app.ui.screens.DayEditorScreen
 import com.workoutplus.app.ui.screens.ExerciseDetailScreen
 import com.workoutplus.app.ui.screens.ExportScreen
 import com.workoutplus.app.ui.screens.HistoryScreen
@@ -18,6 +19,7 @@ import com.workoutplus.app.ui.screens.LibraryDetailScreen
 import com.workoutplus.app.ui.screens.LibraryEditScreen
 import com.workoutplus.app.ui.screens.LibraryScreen
 import com.workoutplus.app.ui.screens.PlansScreen
+import com.workoutplus.app.ui.screens.PlanBuilderScreen
 import com.workoutplus.app.ui.screens.ProgressScreen
 import com.workoutplus.app.ui.screens.SessionDetailScreen
 import com.workoutplus.app.ui.screens.SettingsScreen
@@ -136,7 +138,35 @@ fun NavGraph(
             PlansScreen(
                 appVm = appVm,
                 onBack = { navController.popBackStack() },
-                onOpenImport = { navController.navigate(Screen.ImportPlan.route) }
+                onOpenImport = { navController.navigate(Screen.ImportPlan.route) },
+                onOpenPlan = { planId -> navController.navigate(Screen.PlanBuilder.create(planId)) }
+            )
+        }
+
+        composable(
+            route = Screen.PlanBuilder.route,
+            arguments = listOf(navArgument("planId") { type = NavType.StringType })
+        ) { entry ->
+            PlanBuilderScreen(
+                appVm = appVm,
+                planID = entry.arguments?.getString("planId").orEmpty(),
+                onBack = { navController.popBackStack() },
+                onOpenDay = { planId, dayId -> navController.navigate(Screen.DayEditor.create(planId, dayId)) }
+            )
+        }
+
+        composable(
+            route = Screen.DayEditor.route,
+            arguments = listOf(
+                navArgument("planId") { type = NavType.StringType },
+                navArgument("dayId") { type = NavType.StringType }
+            )
+        ) { entry ->
+            DayEditorScreen(
+                appVm = appVm,
+                planID = entry.arguments?.getString("planId").orEmpty(),
+                dayID = entry.arguments?.getString("dayId").orEmpty(),
+                onBack = { navController.popBackStack() }
             )
         }
 
