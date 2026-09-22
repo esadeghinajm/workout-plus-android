@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Workout Plus</string>
+
+    <!-- Tabs -->
+    <string name="tab_workouts">تمرین‌ها</string>
+    <string name="tab_history">تاریخچه</string>
+    <string name="tab_progress">پیشرفت</string>
+    <string name="tab_body">بدن</string>
+
+    <!-- Common -->
+    <string name="done">تمام</string>
+    <string name="cancel">انصراف</string>
+    <string name="save">ذخیره</string>
+    <string name="delete">حذف</string>
+    <string name="remove">حذف</string>
+    <string name="edit">ویرایش</string>
+    <string name="import_">ورود</string>
+    <string name="skip">رد کردن</string>
+    <string name="keep_going">ادامه بده</string>
+    <string name="undo">بازگردانی</string>
+    <string name="close">بستن</string>
+    <string name="add">افزودن</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="rest_label">استراحت</string>
+    <string name="up_next">بعدی: %1$s</string>
+    <string name="superset_now">سوپرست همین حالا: %1$s</string>
+
+    <!-- Home -->
+    <string name="in_progress">در حال اجرا</string>
+    <string name="next_up">بعدی</string>
+    <string name="all_workouts">همه تمرین‌ها</string>
+    <string name="exercise_count">%1$d حرکت</string>
+    <string name="plans">برنامه‌ها</string>
+    <string name="settings">تنظیمات</string>
+    <string name="download_images">دانلود همه تصاویر حرکت‌ها برای استفاده آفلاین</string>
+    <string name="downloading_images">دانلود تصاویر، %1$d از %2$d</string>
+    <string name="unfinished_workout">تمرین ناتمام</string>
+    <string name="resume">ادامه</string>
+    <string name="discard">دور ریختن</string>
+    <string name="unfinished_message">%1$s از %2$s — %3$d حرکت ثبت شده.</string>
+    <string name="store_warning">داده‌های تمرینی باز نشد، بنابراین این جلسه ذخیره نمی‌شود. تا رفع این مشکل چیزی ثبت نکنید — ابتدا برنامه را ببندید و دوباره باز کنید.</string>
+
+    <!-- Workout detail -->
+    <string name="exercises">حرکت‌ها</string>
+    <string name="start_workout">شروع تمرین</string>
+    <string name="finish">پایان</string>
+    <string name="finish_this_workout">این تمرین تمام شود؟</string>
+    <string name="finish_and_save">پایان و ذخیره</string>
+    <string name="discard_this_workout">این تمرین دور ریخته شود؟</string>
+    <string name="another_workout_in_progress">تمرین دیگری در حال اجراست</string>
+    <string name="same_as_suggested">مثل پیشنهاد</string>
+    <string name="relog">ثبت دوباره</string>
+    <string name="logged">ثبت شده</string>
+    <string name="sets_progress">%1$d/%2$d</string>
+    <string name="all_sets_done">همه %1$d ست انجام شد</string>
+    <string name="quick_logged">%1$s %2$s ثبت شد. برای ویرایش بازش کنید.</string>
+    <string name="as_suggested">طبق پیشنهاد</string>
+    <string name="with_empty_sheet">با برگه ست خالی</string>
+    <string name="superset_group">سوپرست %1$s</string>
+    <string name="substituted_label">جایگزین شده</string>
+    <string name="rest_seconds_minus">۱۵ ثانیه از استراحت کم کن</string>
+    <string name="rest_seconds_plus">۱۵ ثانیه به استراحت اضافه کن</string>
+    <string name="minus_15">−۱۵</string>
+    <string name="plus_15">+۱۵</string>
+
+    <!-- Exercise detail -->
+    <string name="where_you_feel_it">کجا را حس می‌کنید</string>
+    <string name="how_to_do_it">نحوه انجام</string>
+    <string name="tip">نکته</string>
+    <string name="log_sets">ثبت ست‌ها</string>
+    <string name="edit_sets">ویرایش ست‌ها</string>
+    <string name="swap_exercise_label">این حرکت را با حرکت دیگری عوض کن</string>
+    <string name="standing_in_for">جایگزین %1$s</string>
+    <string name="rest_suffix">استراحت %1$s</string>
+    <string name="no_image_available">تصویری موجود نیست</string>
+    <string name="couldnt_load_image">تصویر بارگذاری نشد</string>
+    <string name="exercise_demo_frame">نمایش حرکت، فریم %1$d از %2$d</string>
+    <string name="next_frame">فریم بعدی</string>
+    <string name="previous_frame">فریم قبلی</string>
+    <string name="pause_demo">توقف نمایش</string>
+    <string name="play_demo">پخش نمایش</string>
+    <string name="held">نگه‌داشته</string>
+
+    <!-- Log sets sheet -->
+    <string name="warmup">گرم</string>
+    <string name="set_number">ست %1$d</string>
+    <string name="warmup_set">ست گرم‌کردن</string>
+    <string name="assisted">کمکی</string>
+    <string name="kg_plain">کیلوگرم</string>
+    <string name="kg_assist">کیلوگرم کمک</string>
+    <string name="kg_added">کیلوگرم اضافه</string>
+    <string name="bodyweight">وزن بدن</string>
+    <string name="reps">تکرار</string>
+    <string name="seconds_label">ثانیه</string>
+    <string name="seconds_short">%1$d ثانیه</string>
+    <string name="weight_reps_short">%1$s×%2$d</string>
+    <string name="total_load">≈ %1$s کیلوگرم کل</string>
+    <string name="how_hard">چقدر سخت بود؟</string>
+    <string name="effort_none">—</string>
+    <string name="effort_easy">راحت</string>
+    <string name="effort_hard">سخت</string>
+    <string name="effort_max">حداکثر</string>
+    <string name="effort_hint_base">میزان سختی ست. بدون این، برنامه نمی‌تواند یک ۱۵ تمیز را از یک جنگ جانانه تشخیص دهد.</string>
+    <string name="effort_hint_heavier">دفعه قبل %1$s کیلوگرم %2$s بود — این سنگین‌تر است.</string>
+    <string name="effort_hint_lighter">دفعه قبل %1$s کیلوگرم %2$s بود — این سبک‌تر است.</string>
+    <string name="effort_hint_same">دفعه قبل این %1$s بود.</string>
+    <string name="last_time">دفعه قبل: %1$s</string>
+    <string name="pr_label">%1$s: %2$s (قبلاً %3$s)</string>
+    <string name="top_set_only">فقط ست آخر</string>
+    <string name="all_sets_at">همه ست‌ها روی %1$s</string>
+    <string name="remove_this_set">حذف این ست</string>
+    <string name="add_set">افزودن ست</string>
+    <string name="warmup_done_with_rest">گرم‌کردن انجام شد · استراحت %1$s</string>
+    <string name="finish_set_n">ثبت ست %1$d · استراحت %2$s</string>
+    <string name="finish_set_n_plain">ثبت ست %1$d</string>
+    <string name="update_this_set">به‌روزرسانی این ست</string>
+    <string name="update_this_set_with_rest">به‌روزرسانی این ست · استراحت %1$s</string>
+    <string name="finish_set_hint">این ست را ثبت می‌کند، تایمر استراحت را روشن می‌کند و به ست بعدی می‌برد.</string>
+    <string name="all_done_hint">همه ست‌های برنامه‌ریزی‌شده ثبت شدند. «تمام» این را می‌بندد.</string>
+    <string name="warmup_note">ست‌های گرم‌کردن از رکوردها، حجم هفتگی و تشخیص توقف حذف می‌شوند.</string>
+    <string name="quick_weigh_in">توزین سریع</string>
+    <string name="quick_weigh_in_body">وزن فعلی شما بار مؤثر امروز این حرکت را تعیین می‌کند.</string>
+
+    <!-- Substitute -->
+    <string name="swap_exercise">تعویض حرکت</string>
+    <string name="swap_explainer">اول گزینه‌های هم‌دسته. ثبت‌های شما حرکتی را که واقعاً انجام دادید به‌عنوان جایگزین %1$s ذخیره می‌کنند — بنابراین نمودار پیشرفت هر حرکت دقیق می‌ماند.</string>
+
+    <!-- History -->
+    <string name="no_workouts_yet">هنوز تمرینی نیست</string>
+    <string name="no_workouts_desc">یک تمرین را تمام کنید تا اینجا نشان داده شود.</string>
+    <string name="sets_count">%1$d ست</string>
+    <string name="delete_workout">این تمرین حذف شود؟</string>
+    <string name="delete_here_and_health">حذف از اینجا و Health</string>
+    <string name="delete_here_only">فقط از اینجا حذف کن</string>
+    <string name="delete_health_message">این تمرین در Apple Health هم نوشته شده بود. حذف فقط از اینجا آن را برای همیشه آنجا باقی می‌گذارد.</string>
+    <string name="warmup_row">گرم‌کردن</string>
+    <string name="stood_in_for">· جایگزین %1$s</string>
+    <string name="estimated_energy">انرژی تخمینی</string>
+    <string name="active_energy">انرژی فعال</string>
+    <string name="active_energy_value">%1$d کیلوکالری</string>
+    <string name="most_likely">به احتمال زیاد %1$s.</string>
+    <string name="notes">یادداشت‌ها</string>
+    <string name="notes_hint">چطور گذشت، چه چیزی درد گرفت…</string>
+    <string name="edit_set">ویرایش ست</string>
+    <string name="not_recorded">ثبت نشده</string>
+    <string name="delete_this_set">حذف این ست</string>
+    <string name="note_hint">هر چیزی که ارزش یادآوری دارد</string>
+    <string name="effort_display_easy">راحت</string>
+    <string name="effort_display_hard">سخت</string>
+    <string name="effort_display_failure">تا ناتوانی</string>
+
+    <!-- Progress -->
+    <string name="progress_title">پیشرفت</string>
+    <string name="bodyweight_title">وزن بدن</string>
+    <string name="waist_title">دور کمر</string>
+    <string name="exercise_progress">پیشرفت حرکت</string>
+    <string name="weekly_volume">حجم هفتگی</string>
+    <string name="possible_stalls">توقف‌های احتمالی</string>
+    <string name="summary">خلاصه</string>
+    <string name="log_two_weigh_ins">برای دیدن روند حداقل دو بار وزن ثبت کنید.</string>
+    <string name="log_two_waist">برای دیدن روند حداقل دو بار دور کمر را ثبت کنید. در دوره بازترکیب، این قبل از وزن جابه‌جا می‌شود.</string>
+    <string name="change">تغییر</string>
+    <string name="finished_workouts_hint">چند تمرین را تمام کنید تا پیشرفت را ببینید.</string>
+    <string name="finished_workouts_volume">چند تمرین را تمام کنید تا توزیع هفتگی را ببینید.</string>
+    <string name="exercise_picker">حرکت</string>
+    <string name="select_dots">انتخاب…</string>
+    <string name="metric">معیار</string>
+    <string name="choose_exercise_above">یک حرکت در بالا انتخاب کنید.</string>
+    <string name="not_enough_data">هنوز داده کافی نیست — این حرکت را حداقل دو بار ثبت کنید.</string>
+    <string name="view_label">نمایش</string>
+    <string name="window_label">بازه</string>
+    <string name="by_muscle">بر اساس عضله</string>
+    <string name="by_week">بر اساس هفته</string>
+    <string name="metric_sets">ست‌ها</string>
+    <string name="metric_volume">حجم</string>
+    <string name="metric_top_weight">سنگین‌ترین ست (kg)</string>
+    <string name="metric_volume_kg">حجم (kg)</string>
+    <string name="weeks_n">%1$d هفته</string>
+    <string name="effective_load_caption">نسبت به وزن بدن ترسیم شده — بالا رفتن یعنی پیشرفت، چه کم‌کردن کمک باشد چه افزودن وزنه.</string>
+    <string name="assist_caption">این کمک است نه بار — پایین رفتن یعنی پیشرفت. برای نمودار ترکیبی یک ورودی وزن بدن ثبت کنید.</string>
+    <string name="mixed_vocabulary">بخشی از این تاریخچه با برچسب‌های برنامه‌ی دیگری ثبت شده. اینجا با هم ادغام شده‌اند — تنظیمات می‌تواند آن‌ها را برای همیشه بازنویسی کند.</string>
+    <string name="sets_per_week_caption">میانگین ست‌های سخت در هفته طی %1$d هفته گذشته. خط‌چین‌ها محدوده ۱۰ تا ۲۰ هستند که برای عضله‌ی در اولویت ارزش هدف‌گذاری دارند.</string>
+    <string name="volume_per_week_caption">میانگین حجم هفتگی (kg × تکرار) طی %1$d هفته گذشته. حرکات کمکی حذف شده‌اند — کیلوگرم کمک ضربدر تکرار، کار محسوب نمی‌شود.</string>
+    <string name="week_total_caption">مجموع %1$s در هفته در کل آنچه تمرین کردید. برای دیدن محل آن از «بر اساس عضله» استفاده کنید.</string>
+    <string name="hard_sets">ست سخت</string>
+    <string name="volume_label">حجم</string>
+    <string name="avg">میانگین %1$s</string>
+    <string name="stall_detail_reps">%1$d ثانیه برای %2$d جلسه</string>
+    <string name="stall_detail_kg">%1$s %2$s برای %3$d جلسه</string>
+    <string name="total_workouts">کل تمرین‌ها</string>
+    <string name="body_entries">ورودی‌های بدن</string>
+    <string name="last_workout">آخرین تمرین</string>
+    <string name="export_backup_label">خروجی و پشتیبان‌گیری از داده‌ها</string>
+
+    <!-- Body -->
+    <string name="no_body_entries">هنوز ورودی‌ای نیست</string>
+    <string name="no_body_entries_desc">وزن و یک عکس پیشرفت ثبت کنید تا پیگیری شروع شود.</string>
+    <string name="add_entry">افزودن ورودی</string>
+    <string name="compare_photos">مقایسه عکس‌ها</string>
+    <string name="add_entry_plus">افزودن ورودی</string>
+    <string name="new_entry">ورودی جدید</string>
+    <string name="date">تاریخ</string>
+    <string name="log_weight">ثبت وزن</string>
+    <string name="weight_kg">وزن (kg)</string>
+    <string name="log_waist">ثبت دور کمر</string>
+    <string name="waist_cm">دور کمر (cm)</string>
+    <string name="waist_note">روی ناف، صبح اول وقت و در حالت آرام اندازه بگیرید. هر بار شرایط یکسان.</string>
+    <string name="progress_photo">عکس پیشرفت</string>
+    <string name="camera">دوربین</string>
+    <string name="library">گالری</string>
+    <string name="remove_photo">حذف عکس</string>
+    <string name="note_optional">یادداشت (اختیاری)</string>
+    <string name="note_how_feeling">احساست چطور است و…</string>
+    <string name="couldnt_save">ذخیره نشد: %1$s</string>
+    <string name="compare">مقایسه</string>
+    <string name="need_two_photos">دو عکس لازم است</string>
+    <string name="need_two_photos_desc">برای مقایسه حداقل دو ورودی دارای عکس ثبت کنید.</string>
+    <string name="before">قبل</string>
+    <string name="after">بعد</string>
+    <string name="delta_label">%1$s %2$s%3$s %4$s</string>
+
+    <!-- Plans -->
+    <string name="your_plans">برنامه‌های شما</string>
+    <string name="plan_meta">%1$d تمرین · هفته‌ای %2$d بار</string>
+    <string name="import_plan">ورود برنامه</string>
+    <string name="paste_json">JSON را بچسبانید</string>
+    <string name="import_intro">برنامه را به‌صورت JSON بچسبانید یا یک فایل .json وارد کنید. از LLM بخواهید آن را در قالب زیر خروجی دهد.</string>
+    <string name="import_from_file">ورود از فایل</string>
+    <string name="problems">مشکلات</string>
+    <string name="replace_plan">%1$s جایگزین شود؟</string>
+    <string name="replace">جایگزین کن</string>
+    <string name="replace_message">برنامه‌ای با همین شناسه نصب است. ورود آن را بازنویسی می‌کند — جلسات ثبت‌شده شما تحت تأثیر قرار نمی‌گیرند.</string>
+    <string name="couldnt_read_file">خواندن آن فایل ممکن نشد.</string>
+    <string name="not_valid_plan">این یک برنامه معتبر نیست. %1$s</string>
+
+    <!-- Settings -->
+    <string name="app_signing">امضای برنامه</string>
+    <string name="rest_timer">تایمر استراحت</string>
+    <string name="start_rest_auto">شروع خودکار استراحت</string>
+    <string name="notify_rest">وقتی استراحت تمام شد خبرم کن</string>
+    <string name="notifications_off">اعلان‌ها برای Workout Plus در تنظیمات سیستم خاموش است.</string>
+    <string name="rest_timer_note">مدت استراحت از تجویز هر حرکت می‌آید — برای ۵ تا ۸ سنگین طولانی و برای حرکات پرتکرار سبک کوتاه. می‌توانید هنگام کار ۱۵ ثانیه کم یا زیاد کنید.</string>
+    <string name="exercise_images">تصاویر حرکت‌ها</string>
+    <string name="saved_on_phone">ذخیره‌شده روی این گوشی</string>
+    <string name="images_bytes">%1$d تصویر · %2$s</string>
+    <string name="download_every_image">همه تصاویر را همین حالا دانلود کن</string>
+    <string name="downloading">در حال دانلود…</string>
+    <string name="free_up_space">آزادسازی فضا</string>
+    <string name="images_note">تصاویر یک بار دانلود و برای همیشه نگه داشته می‌شوند و در پشتیبان دستگاه شما قرار می‌گیرند — پس لینک خراب یا گوشی جدید نمی‌تواند آن‌ها را از بین ببرد. با تغییر برنامه چیزی حذف نمی‌شود، چون تاریخچه شما هنوز به آن حرکات اشاره دارد. «آزادسازی فضا» تصاویری را حذف می‌کند که دیگر هیچ برنامه نصب‌شده‌ای استفاده نمی‌کند.</string>
+    <string name="history_tags">برچسب‌های تاریخچه</string>
+    <string name="retag_count">%1$d ست ثبت‌شده برچسب متفاوتی از این برنامه دارند.</string>
+    <string name="and_more">…و %1$d مورد دیگر</string>
+    <string name="retag_button">برچسب تاریخچه را با این برنامه هماهنگ کن</string>
+    <string name="tags_match">همه چیز در تاریخچه شما از قبل با گروه‌های عضلانی این برنامه مطابقت دارد.</string>
+    <string name="tags_note">هر برنامه برچسب‌های خودش را می‌سازد — یکی فیس پول را «Posture» صدا می‌زند و بعدی «Upper Back». نمودارها مترادف‌های واضح را ادغام می‌کنند. این برچسب‌های ذخیره‌شده را دقیقاً با %1$s هماهنگ می‌کند که تنها راه رفع اختلافی است که فهرست مترادف‌ها نمی‌تواند حدس بزند.</string>
+    <string name="about_you">درباره شما</string>
+    <string name="height">قد</string>
+    <string name="set_value">تنظیم</string>
+    <string name="date_of_birth">تاریخ تولد</string>
+    <string name="sex">جنسیت</string>
+    <string name="metric_note">همه چیز در این برنامه متریک است — در سرتاسر سانتی‌متر و کیلوگرم.</string>
+    <string name="profile_note">فقط برای یک چیز استفاده می‌شود: تبدیل وزن بدن به نرخ سوخت‌وساز پایه برای تخمین کالری. روی همین دستگاه می‌ماند، خروجی گرفته نمی‌شود و جایی ارسال نمی‌شود.</string>
+    <string name="data">داده‌ها</string>
+    <string name="export_backup">خروجی و پشتیبان</string>
+    <string name="plans_couldnt_save">برنامه‌های شما ذخیره نشد: %1$s</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="privacy_note">عکس‌های پیشرفت فقط روی همین دستگاه ذخیره می‌شوند و هرگز در خروجی یا پشتیبان قرار نمی‌گیرند.</string>
+    <string name="retag_confirm_title">%1$d ست ثبت‌شده دوباره برچسب‌گذاری شود؟</string>
+    <string name="retag_confirm_message">این برچسب گروه عضلانی ذخیره‌شده روی آن ست‌ها را بازنویسی می‌کند. وزن، تکرار و تاریخ دست‌نخورده می‌مانند و پشتیبان گرفته‌شده پیش از این می‌تواند برچسب‌های قدیمی را برگرداند.</string>
+    <string name="retag_done">%1$d ست برای هماهنگی با %2$s دوباره برچسب‌گذاری شد.</string>
+
+    <!-- Export -->
+    <string name="export_data">خروجی داده‌ها</string>
+    <string name="workouts_label">تمرین‌ها</string>
+    <string name="logged_sets">ست‌های ثبت‌شده</string>
+    <string name="prepare_workout_sets">آماده‌سازی workout_sets.csv</string>
+    <string name="share_workout_sets">اشتراک‌گذاری workout_sets.csv</string>
+    <string name="prepare_body_stats">آماده‌سازی body_stats.csv</string>
+    <string name="share_body_stats">اشتراک‌گذاری body_stats.csv</string>
+    <string name="copy_clipboard">کپی در کلیپ‌بورد</string>
+    <string name="workout_sets_copied">ست‌های تمرین کپی شد</string>
+    <string name="body_stats_copied">آمار بدن کپی شد</string>
+    <string name="sets_csv_note">یک ردیف برای هر ست، به همان ترتیبی که تمرین کردید، همراه با ستون‌های گرم‌کردن و شدت.</string>
+    <string name="full_backup">پشتیبان کامل</string>
+    <string name="prepare_backup">آماده‌سازی فایل پشتیبان</string>
+    <string name="share_backup">اشتراک‌گذاری workout-plus-backup.json</string>
+    <string name="restore_backup">بازیابی از پشتیبان</string>
+    <string name="backup_note">شامل برنامه‌ها، همه جلسات و ست‌ها و اندازه‌های بدن است. عکس‌ها شامل نمی‌شوند. بازیابی فقط چیزهای نبوده را اضافه می‌کند، هرگز بازنویسی نمی‌کند و برنامه فعال را تغییر نمی‌دهد.</string>
+    <string name="preparing">آماده‌سازی %1$s…</string>
+    <string name="export_privacy_note">عکس‌ها در هیچ خروجی نیستند — فقط وزن، تکرار، تاریخ، اندازه‌ها و یادداشت‌ها.</string>
+    <string name="restore_result">%1$d جلسه، %2$d ورودی بدن و %3$d برنامه بازیابی شد.</string>
+    <string name="restore_failed">بازیابی ناموفق بود: %1$s</string>
+    <string name="no_file_selected">فایلی انتخاب نشد.</string>
+
+    <!-- Energy explanation -->
+    <string name="energy_sets_over_minutes">%1$d ست کاری در %2$d دقیقه فعال</string>
+    <string name="energy_idle_removed">%1$d دقیقه بی‌کاری به حساب نیامد</string>
+    <string name="energy_density">%1$s ست/دقیقه → %2$s MET</string>
+    <string name="energy_scaled_profile">بر اساس نرخ سوخت‌وساز پایه شما (قد، سن، جنسیت)</string>
+    <string name="energy_scaled_bodyweight">فقط بر اساس وزن بدن — برای عدد بهتر قد و سن را در تنظیمات وارد کنید</string>
+
+    <!-- Progression suggestions -->
+    <string name="first_time_headline">بار اول</string>
+    <string name="first_time_detail">وزنی انتخاب کنید که بتوانید ۲ تکرار قبل از ناتوانی متوقف شوید.</string>
+    <string name="progress_hold">نگه‌داشتن را پیش ببر</string>
+    <string name="progress_hold_detail">همه ست‌ها را %1$d ثانیه زدید. ۵ ثانیه اضافه کنید یا به واریاسیون سخت‌تر بروید.</string>
+    <string name="hold_steady">ثابت بمان</string>
+    <string name="hold_steady_detail">قبل از پیشرفت، روی همه ست‌ها %1$d ثانیه را هدف بگیرید.</string>
+    <string name="repeat_load">تکرار %1$s</string>
+    <string name="repeat_load_detail">به %1$d رسیدید اما ست آخر تا ناتوانی رفت. یک جلسه دیگر همین بار را مالک شوید و بعد تغییر دهید.</string>
+    <string name="stay_at">بمان روی %1$s</string>
+    <string name="lowest_set_below">پایین‌ترین ست %1$d تکرار بود، زیر کف %2$d. %3$s</string>
+    <string name="chase_reps">اول تکرارها را بالا ببر.</string>
+    <string name="keep_assist_until_reps">کمک را همین‌جا نگه دار تا تکرارها بالا بروند.</string>
+    <string name="get_high_then_add">روی همه ست‌ها به %1$d برس، بعد وزنه اضافه کن.</string>
+    <string name="get_high_then_drop">روی همه ست‌ها به %1$d برس، بعد کمک را کم کن.</string>
+    <string name="tag_effort_sharper">سختی ست آخر را ثبت کن تا این دقیق‌تر شود.</string>
+    <string name="try_kg">%1$s کیلوگرم را امتحان کن</string>
+    <string name="try_kg_assist">%1$s کیلوگرم کمک را امتحان کن</string>
+    <string name="try_kg_added">%1$s کیلوگرم اضافه را امتحان کن</string>
+    <string name="try_unassisted">بدون کمک امتحان کن</string>
+    <string name="make_it_harder">سخت‌ترش کن</string>
+    <string name="make_it_harder_detail">همه ست‌ها روی وزن بدن به %1$d رسیدند. پایین‌آمدن را آرام کن، به واریاسیون سخت‌تر برو یا دمبل را بین پاهایت نگه دار.</string>
+    <string name="add_weight_headline">وزنه اضافه کن</string>
+    <string name="add_weight_bodyweight_detail">همه ست‌ها بدون هیچ کمکی به %1$d رسیدند. کمربند را بار کن یا تکرارهای اضافه را ذخیره کن.</string>
+    <string name="take_across_sets">%1$s را روی همه ست‌ها ببر</string>
+    <string name="top_set_full_range">ست آخرت روی %1$s به %2$d رسید — کل محدوده، در خسته‌ترین ست روز. چیزی برای آزمایش نمانده.</string>
+    <string name="top_set_in_range">ست آخرت روی %1$s مقدار %2$d داد، داخل محدوده %3$d–%4$d. همه ست‌ها را آنجا شروع کن و تکرارها را به %4$d برگردان.</string>
+    <string name="start_at">از %1$s شروع کن</string>
+    <string name="probe_just_under">آزمایش %1$d داد، کمی زیر کف %2$d — اما آن ست آخرت بود، با پاهای تازه بهتر می‌شود. همه ست‌ها را از %3$s شروع کن و انتظار داشته باش یکی دو جلسه تکرارها کم باشند.</string>
+    <string name="back_to">برگرد به %1$s</string>
+    <string name="probe_too_big">آزمایش روی %1$s فقط %2$d داد. آن جهش زیادی بزرگ بود — روی %3$s بازسازی کن و دفعه بعد %4$s را امتحان کن.</string>
+    <string name="all_sets_hit_kg">همه ست‌ها روی %2$s کیلوگرم به %1$d رسیدند.</string>
+    <string name="tagged_easy_double">آن را راحت ثبت کردی، پس این جهش دوبرابر است.</string>
+    <string name="pct_jump">این یک جهش %1$d٪ است — فقط روی ست آخر امتحانش کن.</string>
+    <string name="all_sets_assist">همه ست‌ها روی %1$d با %2$s کیلوگرم کمک رسیدند. کمک کمتر یعنی پیشرفت.</string>
+    <string name="all_sets_added">همه ست‌ها روی %1$d با %2$s کیلوگرم اضافه رسیدند.</string>
+    <string name="all_sets_bodyweight">همه ست‌ها روی وزن بدن به %1$d رسیدند.</string>
+    <string name="last_of_assist">این آخرین کمک بود — قدم بعدی یک تکرار تمیز با وزن بدن است.</string>
+    <string name="less_help_pct">این %1$d٪ کمک کمتر است — انتظار داشته باش ست آخر زشت شود.</string>
+
+    <!-- Stall actions -->
+    <string name="stall_action_timed">۵ ثانیه به یک ست اضافه کن یا چند هفته به واریاسیون سخت‌تر برو.</string>
+    <string name="stall_action_assisted">کمک را فقط در ست اول به کوچک‌ترین پله کم کن و بقیه را همان‌جا نگه دار. اگر تکان نخورد، هر جلسه را با ۳ تکرار منفی آرام تمام کن.</string>
+    <string name="stall_action_bodyweight">وزن بدن جایی جز تکرار و اهرم ندارد. پایین‌آمدن را به ۳ ثانیه آرام کن یا به واریاسیون سخت‌تر برو.</string>
+    <string name="stall_action_swap">پنج جلسه یا بیشتر یک هفته بد نیست، محرک اشتباه است. این را ۴ تا ۶ هفته با واریاسیون دیگری از همان حرکت عوض کن و بعد برگرد.</string>
+    <string name="stall_action_deload">یک هفته سبک بگیر: تا حدود %1$s کیلوگرم کم کن، تکرارها را راحت نگه دار و بعد بازسازی کن. توقف معمولاً از خستگی است نه کم‌کاری.</string>
+
+    <!-- PR kinds -->
+    <string name="pr_kind_weight">سنگین‌ترین ست</string>
+    <string name="pr_kind_effective">بهترین بار</string>
+    <string name="pr_kind_reps">بیشترین تکرار</string>
+    <string name="pr_kind_volume">بهترین حجم ست</string>
+    <string name="pr_kind_duration">طولانی‌ترین نگه‌داشتن</string>
+
+    <!-- Sex -->
+    <string name="sex_male">مرد</string>
+    <string name="sex_female">زن</string>
+    <string name="sex_unspecified">ترجیح می‌دهم نگویم</string>
+
+    <!-- Language -->
+    <string name="language">زبان</string>
+    <string name="language_system">پیش‌فرض سیستم</string>
+    <string name="language_english">English</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_note">زبان برنامه را بدون تغییر زبان گوشی عوض می‌کند.</string>
+    <string name="language_system_settings">زبان را از تنظیمات سیستم → برنامه‌ها → Workout Plus → Language تغییر دهید.</string>
+</resources>

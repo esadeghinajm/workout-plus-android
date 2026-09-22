@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Handle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M46.5,52.5 h15 a1.5,1.5 0 0 1 1.5,1.5 a1.5,1.5 0 0 1 -1.5,1.5 h-15 a1.5,1.5 0 0 1 -1.5,-1.5 a1.5,1.5 0 0 1 1.5,-1.5 z" />
+
+    <!-- Left plates -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40.5,45.5 h1.5 a2,2 0 0 1 2,2 v13 a2,2 0 0 1 -2,2 h-1.5 a2,2 0 0 1 -2,-2 v-13 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,43.5 h2 a2,2 0 0 1 2,2 v17 a2,2 0 0 1 -2,2 h-2 a2,2 0 0 1 -2,-2 v-17 a2,2 0 0 1 2,-2 z" />
+
+    <!-- Right plates -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M66,45.5 h1.5 a2,2 0 0 1 2,2 v13 a2,2 0 0 1 -2,2 h-1.5 a2,2 0 0 1 -2,-2 v-13 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M72,43.5 h2 a2,2 0 0 1 2,2 v17 a2,2 0 0 1 -2,2 h-2 a2,2 0 0 1 -2,-2 v-17 a2,2 0 0 1 2,-2 z" />
+</vector>

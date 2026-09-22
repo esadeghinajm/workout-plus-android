@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Workout Plus</string>
+
+    <!-- Tabs -->
+    <string name="tab_workouts">Workouts</string>
+    <string name="tab_history">History</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_body">Body</string>
+
+    <!-- Common -->
+    <string name="done">Done</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="remove">Remove</string>
+    <string name="edit">Edit</string>
+    <string name="import_">Import</string>
+    <string name="skip">Skip</string>
+    <string name="keep_going">Keep Going</string>
+    <string name="undo">Undo</string>
+    <string name="close">Close</string>
+    <string name="add">Add</string>
+    <string name="retry">Retry</string>
+    <string name="share">Share</string>
+    <string name="rest_label">REST</string>
+    <string name="up_next">Up next: %1$s</string>
+    <string name="superset_now">Superset now: %1$s</string>
+
+    <!-- Home -->
+    <string name="in_progress">In progress</string>
+    <string name="next_up">Next up</string>
+    <string name="all_workouts">All workouts</string>
+    <string name="exercise_count">%1$d exercises</string>
+    <string name="plans">Plans</string>
+    <string name="settings">Settings</string>
+    <string name="download_images">Download all exercise images for offline use</string>
+    <string name="downloading_images">Downloading images, %1$d of %2$d</string>
+    <string name="unfinished_workout">Unfinished workout</string>
+    <string name="resume">Resume</string>
+    <string name="discard">Discard</string>
+    <string name="unfinished_message">%1$s from %2$s — %3$d exercise(s) logged.</string>
+    <string name="store_warning">Your training data couldn\'t be opened, so this session won\'t be saved. Don\'t log anything until this is fixed — quit and reopen the app first.</string>
+
+    <!-- Workout detail -->
+    <string name="exercises">Exercises</string>
+    <string name="start_workout">Start Workout</string>
+    <string name="finish">Finish</string>
+    <string name="finish_this_workout">Finish this workout?</string>
+    <string name="finish_and_save">Finish &amp; Save</string>
+    <string name="discard_this_workout">Discard this workout?</string>
+    <string name="another_workout_in_progress">Another workout is in progress</string>
+    <string name="same_as_suggested">Same as suggested</string>
+    <string name="relog">Re-log</string>
+    <string name="logged">Logged</string>
+    <string name="sets_progress">%1$d/%2$d</string>
+    <string name="all_sets_done">All %1$d sets done</string>
+    <string name="quick_logged">%1$s logged %2$s. Open it to adjust.</string>
+    <string name="as_suggested">as suggested</string>
+    <string name="with_empty_sheet">with an empty set sheet</string>
+    <string name="superset_group">SUPERSET %1$s</string>
+    <string name="substituted_label">Substituted</string>
+    <string name="rest_seconds_minus">Take 15 seconds off the rest</string>
+    <string name="rest_seconds_plus">Add 15 seconds to the rest</string>
+    <string name="minus_15">−15</string>
+    <string name="plus_15">+15</string>
+
+    <!-- Exercise detail -->
+    <string name="where_you_feel_it">Where you feel it</string>
+    <string name="how_to_do_it">How to do it</string>
+    <string name="tip">Tip</string>
+    <string name="log_sets">Log Sets</string>
+    <string name="edit_sets">Edit Sets</string>
+    <string name="swap_exercise_label">Swap this exercise for another</string>
+    <string name="standing_in_for">Standing in for %1$s</string>
+    <string name="rest_suffix">%1$s rest</string>
+    <string name="no_image_available">No image available</string>
+    <string name="couldnt_load_image">Couldn\'t load image</string>
+    <string name="exercise_demo_frame">Exercise demonstration, frame %1$d of %2$d</string>
+    <string name="next_frame">Next frame</string>
+    <string name="previous_frame">Previous frame</string>
+    <string name="pause_demo">Pause the demonstration</string>
+    <string name="play_demo">Play the demonstration</string>
+    <string name="held">Held</string>
+
+    <!-- Log sets sheet -->
+    <string name="warmup">W</string>
+    <string name="set_number">Set %1$d</string>
+    <string name="warmup_set">Warm-up set</string>
+    <string name="assisted">Assisted</string>
+    <string name="kg_plain">kg</string>
+    <string name="kg_assist">kg assist</string>
+    <string name="kg_added">kg added</string>
+    <string name="bodyweight">bodyweight</string>
+    <string name="reps">reps</string>
+    <string name="seconds_label">Seconds</string>
+    <string name="seconds_short">%1$ds</string>
+    <string name="weight_reps_short">%1$s×%2$d</string>
+    <string name="total_load">≈ %1$s kg total</string>
+    <string name="how_hard">How hard?</string>
+    <string name="effort_none">—</string>
+    <string name="effort_easy">Easy</string>
+    <string name="effort_hard">Hard</string>
+    <string name="effort_max">Max</string>
+    <string name="effort_hint_base">How hard the set was. The app can\'t tell a clean 15 from a grinder without this.</string>
+    <string name="effort_hint_heavier">Last time %1$s kg felt %2$s — this is heavier.</string>
+    <string name="effort_hint_lighter">Last time %1$s kg felt %2$s — this is lighter.</string>
+    <string name="effort_hint_same">Last time this felt %1$s.</string>
+    <string name="last_time">Last time: %1$s</string>
+    <string name="pr_label">%1$s: %2$s (was %3$s)</string>
+    <string name="top_set_only">Top set only</string>
+    <string name="all_sets_at">All sets at %1$s</string>
+    <string name="remove_this_set">Remove this set</string>
+    <string name="add_set">Add a set</string>
+    <string name="warmup_done_with_rest">Warm-up done · rest %1$s</string>
+    <string name="finish_set_n">Finish set %1$d · rest %2$s</string>
+    <string name="finish_set_n_plain">Finish set %1$d</string>
+    <string name="update_this_set">Update this set</string>
+    <string name="update_this_set_with_rest">Update this set · rest %1$s</string>
+    <string name="finish_set_hint">Banks this set, starts the rest clock, and moves you to the next one.</string>
+    <string name="all_done_hint">Every planned set is banked. Done closes this.</string>
+    <string name="warmup_note">Warm-up sets are excluded from PRs, weekly volume and stall detection.</string>
+    <string name="quick_weigh_in">Quick Weigh-In</string>
+    <string name="quick_weigh_in_body">Your current bodyweight sets today\'s effective load for this exercise.</string>
+
+    <!-- Substitute -->
+    <string name="swap_exercise">Swap Exercise</string>
+    <string name="swap_explainer">Same-category options first. Your logs record the exercise you actually did, tagged as a stand-in for %1$s — so each progression chart stays accurate.</string>
+
+    <!-- History -->
+    <string name="no_workouts_yet">No workouts yet</string>
+    <string name="no_workouts_desc">Finish a workout and it\'ll show up here.</string>
+    <string name="sets_count">%1$d sets</string>
+    <string name="delete_workout">Delete this workout?</string>
+    <string name="delete_here_and_health">Delete here and in Health</string>
+    <string name="delete_here_only">Delete here only</string>
+    <string name="delete_health_message">This workout was also written to Apple Health. Deleting here alone leaves it there forever.</string>
+    <string name="warmup_row">Warm-up</string>
+    <string name="stood_in_for">· stood in for %1$s</string>
+    <string name="estimated_energy">Estimated energy</string>
+    <string name="active_energy">Active energy</string>
+    <string name="active_energy_value">%1$d kcal</string>
+    <string name="most_likely">Most likely %1$s.</string>
+    <string name="notes">Notes</string>
+    <string name="notes_hint">How it went, anything that hurt…</string>
+    <string name="edit_set">Edit set</string>
+    <string name="not_recorded">Not recorded</string>
+    <string name="delete_this_set">Delete this set</string>
+    <string name="note_hint">Anything worth remembering</string>
+    <string name="effort_display_easy">easy</string>
+    <string name="effort_display_hard">hard</string>
+    <string name="effort_display_failure">to failure</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="bodyweight_title">Bodyweight</string>
+    <string name="waist_title">Waist</string>
+    <string name="exercise_progress">Exercise progress</string>
+    <string name="weekly_volume">Weekly volume</string>
+    <string name="possible_stalls">Possible stalls</string>
+    <string name="summary">Summary</string>
+    <string name="log_two_weigh_ins">Log at least two weigh-ins to see a trend.</string>
+    <string name="log_two_waist">Log waist at least twice to see a trend. During recomposition this moves before your weight does.</string>
+    <string name="change">Change</string>
+    <string name="finished_workouts_hint">Finish some workouts to see progression.</string>
+    <string name="finished_workouts_volume">Finish some workouts to see your weekly distribution.</string>
+    <string name="exercise_picker">Exercise</string>
+    <string name="select_dots">Select…</string>
+    <string name="metric">Metric</string>
+    <string name="choose_exercise_above">Choose an exercise above.</string>
+    <string name="not_enough_data">Not enough data yet — log this exercise at least twice.</string>
+    <string name="view_label">View</string>
+    <string name="window_label">Window</string>
+    <string name="by_muscle">By muscle</string>
+    <string name="by_week">By week</string>
+    <string name="metric_sets">Sets</string>
+    <string name="metric_volume">Volume</string>
+    <string name="metric_top_weight">Top set (kg)</string>
+    <string name="metric_volume_kg">Volume (kg)</string>
+    <string name="weeks_n">%1$d wks</string>
+    <string name="effective_load_caption">Plotted against your bodyweight — up is progress whether that\'s less assist or added weight.</string>
+    <string name="assist_caption">This is assistance, not load — down is progress. Log a bodyweight entry to switch to the combined chart.</string>
+    <string name="mixed_vocabulary">Some of this history was logged under a different plan\'s tags. They\'re folded together here — Settings can rewrite them permanently if you\'d rather.</string>
+    <string name="sets_per_week_caption">Average hard sets per week over the last %1$d weeks. The dashed lines are the 10–20 range worth aiming at for a muscle you\'re prioritising.</string>
+    <string name="volume_per_week_caption">Average weekly volume (kg × reps) over the last %1$d weeks. Assisted lifts are excluded — kilos of help times reps isn\'t work.</string>
+    <string name="week_total_caption">Total %1$s per week across everything you trained. Use \"By muscle\" to see where it went.</string>
+    <string name="hard_sets">hard sets</string>
+    <string name="volume_label">volume</string>
+    <string name="avg">avg %1$s</string>
+    <string name="stall_detail_reps">%1$ds for %2$d sessions</string>
+    <string name="stall_detail_kg">%1$s %2$s for %3$d sessions</string>
+    <string name="total_workouts">Total workouts</string>
+    <string name="body_entries">Body entries</string>
+    <string name="last_workout">Last workout</string>
+    <string name="export_backup_label">Export and back up your data</string>
+
+    <!-- Body -->
+    <string name="no_body_entries">No entries yet</string>
+    <string name="no_body_entries_desc">Log your weight and a progress photo to start tracking.</string>
+    <string name="add_entry">Add Entry</string>
+    <string name="compare_photos">Compare photos</string>
+    <string name="add_entry_plus">Add entry</string>
+    <string name="new_entry">New Entry</string>
+    <string name="date">Date</string>
+    <string name="log_weight">Log weight</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="log_waist">Log waist</string>
+    <string name="waist_cm">Waist (cm)</string>
+    <string name="waist_note">Measure at the navel, first thing in the morning, relaxed. Same conditions every time.</string>
+    <string name="progress_photo">Progress photo</string>
+    <string name="camera">Camera</string>
+    <string name="library">Library</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="note_how_feeling">How you\'re feeling, etc.</string>
+    <string name="couldnt_save">Couldn\'t save: %1$s</string>
+    <string name="compare">Compare</string>
+    <string name="need_two_photos">Need two photos</string>
+    <string name="need_two_photos_desc">Log at least two entries with photos to compare.</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+    <string name="delta_label">%1$s %2$s%3$s %4$s</string>
+
+    <!-- Plans -->
+    <string name="your_plans">Your plans</string>
+    <string name="plan_meta">%1$d workouts · %2$d×/week</string>
+    <string name="import_plan">Import Plan</string>
+    <string name="paste_json">Paste JSON</string>
+    <string name="import_intro">Paste a plan as JSON, or import a .json file. Ask your LLM to output it in the schema below.</string>
+    <string name="import_from_file">Import from file</string>
+    <string name="problems">Problems</string>
+    <string name="replace_plan">Replace %1$s?</string>
+    <string name="replace">Replace</string>
+    <string name="replace_message">A plan with the same id is already installed. Importing will overwrite it — your logged sessions are not affected.</string>
+    <string name="couldnt_read_file">Couldn\'t read that file.</string>
+    <string name="not_valid_plan">That isn\'t a valid plan. %1$s</string>
+
+    <!-- Settings -->
+    <string name="app_signing">App signing</string>
+    <string name="rest_timer">Rest timer</string>
+    <string name="start_rest_auto">Start rest automatically</string>
+    <string name="notify_rest">Notify me when rest is up</string>
+    <string name="notifications_off">Notifications are turned off for Workout Plus in system Settings.</string>
+    <string name="rest_timer_note">Rest length comes from each exercise\'s prescription — long for heavy 5–8s, short for high-rep isolation. You can add or subtract 15 seconds on the fly.</string>
+    <string name="exercise_images">Exercise images</string>
+    <string name="saved_on_phone">Saved on this phone</string>
+    <string name="images_bytes">%1$d images · %2$s</string>
+    <string name="download_every_image">Download every image now</string>
+    <string name="downloading">Downloading…</string>
+    <string name="free_up_space">Free up space</string>
+    <string name="images_note">Images are downloaded once and kept forever, and they\'re included in your device backup — so a dead link or a new phone can\'t take them away. Nothing is deleted when you switch plans, because your history still refers to those exercises. \"Free up space\" removes images no installed plan uses any more.</string>
+    <string name="history_tags">History tags</string>
+    <string name="retag_count">%1$d logged set(s) are tagged differently from this plan.</string>
+    <string name="and_more">…and %1$d more</string>
+    <string name="retag_button">Re-tag history to match this plan</string>
+    <string name="tags_match">Everything in your history already matches this plan\'s muscle groups.</string>
+    <string name="tags_note">Every plan invents its own tags — one calls face pulls \"Posture\", the next calls them \"Upper Back\". The charts already fold obvious synonyms together. This rewrites the stored tags so they match %1$s exactly, which is the only way to fix a disagreement a synonym list can\'t guess.</string>
+    <string name="about_you">About you</string>
+    <string name="height">Height</string>
+    <string name="set_value">Set</string>
+    <string name="date_of_birth">Date of birth</string>
+    <string name="sex">Sex</string>
+    <string name="metric_note">Everything in this app is metric — centimetres and kilograms throughout.</string>
+    <string name="profile_note">Used for one thing only: turning your bodyweight into a resting metabolic rate for the calorie estimate. It stays on this device, isn\'t exported, and isn\'t sent anywhere.</string>
+    <string name="data">Data</string>
+    <string name="export_backup">Export &amp; backup</string>
+    <string name="plans_couldnt_save">Your plans couldn\'t be saved: %1$s</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_note">Progress photos are stored on this device only and are never included in an export or a backup.</string>
+    <string name="retag_confirm_title">Re-tag %1$d logged set(s)?</string>
+    <string name="retag_confirm_message">This rewrites the muscle-group tag stored on those sets. Weights, reps and dates are untouched, and a backup taken beforehand can put the old tags back.</string>
+    <string name="retag_done">Re-tagged %1$d set(s) to match %2$s.</string>
+
+    <!-- Export -->
+    <string name="export_data">Export Data</string>
+    <string name="workouts_label">Workouts</string>
+    <string name="logged_sets">Logged sets</string>
+    <string name="prepare_workout_sets">Prepare workout_sets.csv</string>
+    <string name="share_workout_sets">Share workout_sets.csv</string>
+    <string name="prepare_body_stats">Prepare body_stats.csv</string>
+    <string name="share_body_stats">Share body_stats.csv</string>
+    <string name="copy_clipboard">Copy to clipboard</string>
+    <string name="workout_sets_copied">Workout sets copied</string>
+    <string name="body_stats_copied">Body stats copied</string>
+    <string name="sets_csv_note">One row per set, in the order you trained, with warm-up and effort columns.</string>
+    <string name="full_backup">Full backup</string>
+    <string name="prepare_backup">Prepare backup file</string>
+    <string name="share_backup">Share workout-plus-backup.json</string>
+    <string name="restore_backup">Restore from backup</string>
+    <string name="backup_note">Includes plans, every session and set, and body measurements. Photos are not included. Restoring only adds what\'s missing, never overwrites, and never changes which plan is active.</string>
+    <string name="preparing">Preparing %1$s…</string>
+    <string name="export_privacy_note">Photos aren\'t included in any export — only weights, reps, dates, measurements and notes.</string>
+    <string name="restore_result">Restored %1$d session(s), %2$d body entr(ies), %3$d plan(s).</string>
+    <string name="restore_failed">Restore failed: %1$s</string>
+    <string name="no_file_selected">No file selected.</string>
+
+    <!-- Energy explanation -->
+    <string name="energy_sets_over_minutes">%1$d working sets over %2$d active minutes</string>
+    <string name="energy_idle_removed">%1$d idle minutes not counted</string>
+    <string name="energy_density">%1$s sets/min → %2$s METs</string>
+    <string name="energy_scaled_profile">Scaled to your resting rate (height, age, sex)</string>
+    <string name="energy_scaled_bodyweight">Scaled by bodyweight only — add height and age in Settings for a better figure</string>
+
+    <!-- Progression suggestions -->
+    <string name="first_time_headline">First time</string>
+    <string name="first_time_detail">Pick a weight you could stop 2 reps short of failure with.</string>
+    <string name="progress_hold">Progress the hold</string>
+    <string name="progress_hold_detail">You hit %1$ds on every set. Add 5s, or move to a harder variation.</string>
+    <string name="hold_steady">Hold steady</string>
+    <string name="hold_steady_detail">Target %1$ds on all sets before progressing.</string>
+    <string name="repeat_load">Repeat %1$s</string>
+    <string name="repeat_load_detail">You hit %1$d but the last set went to failure. Own this load for one more session before changing it.</string>
+    <string name="stay_at">Stay at %1$s</string>
+    <string name="lowest_set_below">Lowest set was %1$d reps, below the %2$d floor. %3$s</string>
+    <string name="chase_reps">Chase reps first.</string>
+    <string name="keep_assist_until_reps">Keep the assistance here until the reps climb.</string>
+    <string name="get_high_then_add">Get %1$d on every set, then add weight.</string>
+    <string name="get_high_then_drop">Get %1$d on every set, then drop the assist.</string>
+    <string name="tag_effort_sharper">Tag how hard the last set felt and this gets sharper.</string>
+    <string name="try_kg">Try %1$s kg</string>
+    <string name="try_kg_assist">Try %1$s kg assist</string>
+    <string name="try_kg_added">Try %1$s kg added</string>
+    <string name="try_unassisted">Try unassisted</string>
+    <string name="make_it_harder">Make it harder</string>
+    <string name="make_it_harder_detail">All sets hit %1$d at bodyweight. Slow the lowering down, move to a harder variation, or start holding a dumbbell between your feet.</string>
+    <string name="add_weight_headline">Add weight</string>
+    <string name="add_weight_bodyweight_detail">All sets hit %1$d with no assistance at all. Start loading a belt, or bank the extra reps.</string>
+    <string name="take_across_sets">Take %1$s across every set</string>
+    <string name="top_set_full_range">Your top set at %1$s hit %2$d — the full range, on the most fatigued set of the day. There\'s nothing left to test.</string>
+    <string name="top_set_in_range">Your top set at %1$s gave %2$d, inside the %3$d–%4$d range. Start every set there and work the reps back up to %4$d.</string>
+    <string name="start_at">Start at %1$s</string>
+    <string name="probe_just_under">The probe gave %1$d, just under the %2$d floor — but that was your last set, fresh legs will do better. Start every set at %3$s and expect the reps to be short for a session or two.</string>
+    <string name="back_to">Back to %1$s</string>
+    <string name="probe_too_big">The probe at %1$s only gave %2$d. That jump was too big — rebuild at %3$s and try %4$s next time instead.</string>
+    <string name="all_sets_hit_kg">All sets hit %1$d at %2$s kg.</string>
+    <string name="tagged_easy_double">You tagged that as easy, so this is a double jump.</string>
+    <string name="pct_jump">That\'s a +%1$d%% jump — try it on the top set only.</string>
+    <string name="all_sets_assist">All sets hit %1$d at %2$s kg of assistance. Less help is the progress.</string>
+    <string name="all_sets_added">All sets hit %1$d at %2$s kg added.</string>
+    <string name="all_sets_bodyweight">All sets hit %1$d at bodyweight.</string>
+    <string name="last_of_assist">That\'s the last of the assistance — next stop is a clean bodyweight rep.</string>
+    <string name="less_help_pct">That\'s %1$d%% less help — expect the last set to get ugly.</string>
+
+    <!-- Stall actions -->
+    <string name="stall_action_timed">Add 5 seconds to one set, or move to a harder variation for a few weeks.</string>
+    <string name="stall_action_assisted">Drop the assist by the smallest notch on the FIRST set only and keep the rest where they are. If that doesn\'t move, finish each session with 3 slow negatives.</string>
+    <string name="stall_action_bodyweight">Bodyweight has nowhere to go but reps and leverage. Slow the lowering to 3 seconds, or move to a harder variation.</string>
+    <string name="stall_action_swap">Five-plus sessions is not a bad week, it\'s the wrong stimulus. Swap this for a different variation of the same movement for 4–6 weeks, then come back.</string>
+    <string name="stall_action_deload">Take one lighter week: drop to about %1$s kg, keep the reps easy, then rebuild. Stalls are usually fatigue, not a lack of effort.</string>
+
+    <!-- PR kinds -->
+    <string name="pr_kind_weight">Heaviest set</string>
+    <string name="pr_kind_effective">Best load</string>
+    <string name="pr_kind_reps">Most reps</string>
+    <string name="pr_kind_volume">Best set volume</string>
+    <string name="pr_kind_duration">Longest hold</string>
+
+    <!-- Sex -->
+    <string name="sex_male">Male</string>
+    <string name="sex_female">Female</string>
+    <string name="sex_unspecified">Prefer not to say</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_note">Changes the app\'s language without changing the phone\'s.</string>
+    <string name="language_system_settings">Change the language in System settings → Apps → Workout Plus → Language.</string>
+</resources>
