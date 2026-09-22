@@ -24,6 +24,11 @@ data class ExerciseTemplate(
     val isAssisted: Boolean? = null,
     val isBodyweight: Boolean? = null,
     val restSeconds: Int? = null,
+    /** Bilingual content for exercises added from the library. */
+    val nameEn: String? = null,
+    val nameFa: String? = null,
+    val noteEn: String? = null,
+    val noteFa: String? = null,
 ) {
     val id: String get() = explicitID ?: name
 

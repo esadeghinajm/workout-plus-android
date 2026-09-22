@@ -12,6 +12,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.FitnessCenter
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Home
@@ -135,6 +136,7 @@ private fun MainScaffold(navController: NavHostController, appVm: AppViewModel) 
 
     val bottomNavItems = listOf(
         BottomNavItem(R.string.tab_workouts, Icons.Filled.FitnessCenter, Screen.Home.route),
+        BottomNavItem(R.string.tab_exercises, Icons.AutoMirrored.Filled.List, Screen.Library.route),
         BottomNavItem(R.string.tab_history, Icons.Filled.History, Screen.History.route),
         BottomNavItem(R.string.tab_progress, Icons.Filled.Timeline, Screen.Progress.route),
         BottomNavItem(R.string.tab_body, Icons.Filled.Person, Screen.Body.route),

@@ -234,19 +234,14 @@ object ContentI18n {
     )
 
     private val faCategories: Map<String, String> = mapOf(
-        "Legs" to "پاها",
-        "Posterior Chain" to "زنجیره پشتی",
-        "Calves" to "ساق",
+        "Shoulders" to "سرشانه",
         "Chest" to "سینه",
         "Back" to "پشت",
-        "Upper Back" to "بالای پشت",
-        "Shoulders" to "سرشانه",
-        "Arms" to "بازو",
+        "Biceps" to "جلوبازو",
+        "Triceps" to "پشت‌بازو",
+        "Legs" to "پا",
+        "Abs" to "شکم",
         "Forearms" to "ساعد",
-        "Grip" to "قدرت دست",
-        "Core" to "مرکز تنه",
-        "Mobility" to "تحرک",
-        "Cardio" to "هوازی",
         "Other" to "سایر",
     )
 
@@ -306,7 +301,13 @@ object ContentI18n {
     }
 }
 
-fun ExerciseTemplate.localName(): String = ContentI18n.exerciseName(name)
+fun ExerciseTemplate.localName(): String =
+    if (ContentI18n.isFa) nameFa ?: ContentI18n.exerciseName(name)
+    else nameEn ?: name
+
+fun ExerciseTemplate.localNote(): String =
+    if (ContentI18n.isFa) noteFa ?: noteEn ?: tip
+    else noteEn ?: noteFa ?: tip
 fun ExerciseTemplate.localCategory(): String = ContentI18n.category(category)
 fun ExerciseTemplate.localForeignCategory(): String = category
 fun ExerciseTemplate.localFeel(): String = ContentI18n.feel(this)
@@ -334,3 +335,13 @@ fun localizeWorkoutName(workoutID: String, fallback: String): String =
     } else fallback
 
 fun localizeDigits(s: String): String = ContentI18n.digits(s)
+
+/** Library entry name in the current language. */
+fun localizeLibraryName(item: com.workoutplus.app.data.local.entity.LibraryExercise): String =
+    if (ContentI18n.isFa) item.nameFa ?: item.nameEn ?: item.id
+    else item.nameEn ?: item.nameFa ?: item.id
+
+/** Library entry note in the current language. */
+fun localizeLibraryNote(item: com.workoutplus.app.data.local.entity.LibraryExercise): String? =
+    if (ContentI18n.isFa) item.noteFa ?: item.noteEn
+    else item.noteEn ?: item.noteFa

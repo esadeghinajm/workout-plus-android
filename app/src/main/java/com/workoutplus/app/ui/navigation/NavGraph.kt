@@ -14,6 +14,9 @@ import com.workoutplus.app.ui.screens.ExportScreen
 import com.workoutplus.app.ui.screens.HistoryScreen
 import com.workoutplus.app.ui.screens.HomeScreen
 import com.workoutplus.app.ui.screens.ImportPlanScreen
+import com.workoutplus.app.ui.screens.LibraryDetailScreen
+import com.workoutplus.app.ui.screens.LibraryEditScreen
+import com.workoutplus.app.ui.screens.LibraryScreen
 import com.workoutplus.app.ui.screens.PlansScreen
 import com.workoutplus.app.ui.screens.ProgressScreen
 import com.workoutplus.app.ui.screens.SessionDetailScreen
@@ -36,6 +39,34 @@ fun NavGraph(
                 onOpenWorkout = { planID, workoutID ->
                     navController.navigate(Screen.WorkoutDetail.create(planID, workoutID))
                 }
+            )
+        }
+
+        composable(Screen.Library.route) {
+            LibraryScreen(navController = navController, appVm = appVm)
+        }
+
+        composable(
+            route = Screen.LibraryDetail.route,
+            arguments = listOf(navArgument("id") { type = NavType.StringType })
+        ) { entry ->
+            val id = entry.arguments?.getString("id").orEmpty()
+            LibraryDetailScreen(
+                appVm = appVm,
+                id = id,
+                onBack = { navController.popBackStack() },
+                onEdit = { navController.navigate(Screen.LibraryEdit.create(id)) }
+            )
+        }
+
+        composable(
+            route = Screen.LibraryEdit.route,
+            arguments = listOf(navArgument("id") { type = NavType.StringType })
+        ) { entry ->
+            LibraryEditScreen(
+                appVm = appVm,
+                id = entry.arguments?.getString("id").orEmpty(),
+                onBack = { navController.popBackStack() }
             )
         }
 

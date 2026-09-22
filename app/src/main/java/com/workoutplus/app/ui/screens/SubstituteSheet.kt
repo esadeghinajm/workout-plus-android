@@ -35,11 +35,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.workoutplus.app.R
+import com.workoutplus.app.data.local.entity.LibraryExercise
+import com.workoutplus.app.domain.i18n.localizeCategory
+import com.workoutplus.app.domain.i18n.localizeLibraryName
+import com.workoutplus.app.domain.i18n.localName
 import com.workoutplus.app.domain.model.ExerciseTemplate
 import com.workoutplus.app.ui.AppViewModel
-import com.workoutplus.app.domain.i18n.localName
-import com.workoutplus.app.domain.i18n.localCategory
-import com.workoutplus.app.domain.i18n.localPrescription
 import com.workoutplus.app.ui.theme.categoryColor
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -49,20 +50,17 @@ fun SubstituteSheet(
     slot: ExerciseTemplate,
     onDismiss: () -> Unit,
 ) {
-    val plans by appVm.plans.collectAsState()
+    val items by appVm.libraryExercises.collectAsState()
     var search by remember { mutableStateOf("") }
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
-    val candidates = remember(plans, slot.category) {
-        val seen = HashSet<String>()
-        val out = mutableListOf<ExerciseTemplate>()
-        plans.forEach { p -> p.workouts.forEach { w -> w.exercises.forEach { e ->
-            if (seen.add(e.name)) out.add(e)
-        } } }
-        out.sortedWith(compareBy({ if (it.category == slot.category) 0 else 1 }, { it.name }))
+    val filtered = remember(items, slot.category, search) {
+        items
+            .filter {
+                search.isEmpty() || (it.nameFa ?: "").contains(search, true) || (it.nameEn ?: "").contains(search, true)
+            }
+            .sortedWith(compareBy({ if (it.category == slot.category) 0 else 1 }, { localizeLibraryName(it) }))
     }
-    val filtered = if (search.isEmpty()) candidates
-    else candidates.filter { it.name.contains(search, ignoreCase = true) }
 
     ModalBottomSheet(onDismissRequest = onDismiss, sheetState = sheetState) {
         Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
@@ -79,7 +77,7 @@ fun SubstituteSheet(
                 onValueChange = { search = it },
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true,
-                placeholder = { Text(stringResource(R.string.exercise_picker)) }
+                placeholder = { Text(stringResource(R.string.library_search)) }
             )
             Spacer(Modifier.height(8.dp))
             LazyColumn(Modifier.height(420.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -89,7 +87,7 @@ fun SubstituteSheet(
                             .fillMaxWidth()
                             .clip(RoundedCornerShape(10.dp))
                             .clickable {
-                                appVm.substitute(ex, slot.id)
+                                appVm.substituteWithLibrary(ex, slot.id)
                                 onDismiss()
                             }
                             .padding(10.dp),
@@ -98,9 +96,9 @@ fun SubstituteSheet(
                         Box(Modifier.size(8.dp).clip(CircleShape).background(categoryColor(ex.category)))
                         Spacer(Modifier.width(10.dp))
                         Column {
-                            Text(ex.localName())
+                            Text(localizeLibraryName(ex))
                             Text(
-                                "${ex.localCategory()} · ${ex.localPrescription()}",
+                                "${localizeCategory(ex.category)} · ${com.workoutplus.app.util.ltr("${ex.sets} × ${ex.repLow}–${ex.repHigh}")}",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )

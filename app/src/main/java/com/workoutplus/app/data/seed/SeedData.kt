@@ -64,7 +64,7 @@ object SeedData {
                 tip = "Keep your shoulders pulled down, away from your ears. If you feel it mostly in your traps (by your neck), drop the weight."
             ),
             ExerciseTemplate(
-                name = "Dumbbell Biceps Curl", category = "Arms", sets = 3,
+                name = "Dumbbell Biceps Curl", category = "Biceps", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Dumbbell_Bicep_Curl"),
                 feel = "Front of the upper arm (biceps).",
@@ -76,7 +76,7 @@ object SeedData {
                 tip = "No swinging and don't let your elbows drift forward. Control the lowering phase — don't just drop the weight."
             ),
             ExerciseTemplate(
-                name = "Triceps Rope Pushdown", category = "Arms", sets = 3,
+                name = "Triceps Rope Pushdown", category = "Triceps", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Triceps_Pushdown_-_Rope_Attachment"),
                 feel = "Back of the upper arm (triceps).",
@@ -88,7 +88,7 @@ object SeedData {
                 tip = "Only your forearms move — keep your elbows locked at your sides. Don't lean your bodyweight over the rope to force it down."
             ),
             ExerciseTemplate(
-                name = "Plank", category = "Core", sets = 3,
+                name = "Plank", category = "Abs", sets = 3,
                 repRangeLow = 30, repRangeHigh = 45, isTimed = true,
                 imageURLs = dbImages("Plank"),
                 feel = "Your whole midsection bracing — deep abs.",
@@ -155,7 +155,7 @@ object SeedData {
                 tip = "Light weight, strict form. If you're heaving the dumbbells up or shrugging, go lighter."
             ),
             ExerciseTemplate(
-                name = "Reverse Pec Deck (Rear Delts)", category = "Posture", sets = 3,
+                name = "Reverse Pec Deck (Rear Delts)", category = "Shoulders", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Reverse_Machine_Flyes"),
                 feel = "The back of your shoulders — the great posture fixer.",
@@ -167,7 +167,7 @@ object SeedData {
                 tip = "Lead with your elbows and keep your chest on the pad. Don't arch your back or use momentum."
             ),
             ExerciseTemplate(
-                name = "Hammer Curl", category = "Arms", sets = 3,
+                name = "Hammer Curl", category = "Biceps", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Hammer_Curls"),
                 feel = "Front of the upper arm plus the top of the forearm.",
@@ -179,7 +179,7 @@ object SeedData {
                 tip = "Same rules as a normal curl — no swinging, elbows stay pinned to your sides."
             ),
             ExerciseTemplate(
-                name = "Overhead Dumbbell Triceps Extension", category = "Arms", sets = 3,
+                name = "Overhead Dumbbell Triceps Extension", category = "Triceps", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Seated_Triceps_Press"),
                 feel = "Back of the upper arm, especially the inner-rear part.",
@@ -191,7 +191,7 @@ object SeedData {
                 tip = "Keep your upper arms still and elbows from flaring wide — only the forearms move. Start light; this position can strain the elbow if rushed."
             ),
             ExerciseTemplate(
-                name = "Hanging Knee / Leg Raise", category = "Core", sets = 3,
+                name = "Hanging Knee / Leg Raise", category = "Abs", sets = 3,
                 repRangeLow = 10, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Hanging_Leg_Raise"),
                 feel = "Lower belly (lower abs).",
@@ -246,7 +246,7 @@ object SeedData {
                 tip = "Use a full range each rep — big stretch at the bottom, hard squeeze at the top."
             ),
             ExerciseTemplate(
-                name = "Cable Face Pull", category = "Posture", sets = 3,
+                name = "Cable Face Pull", category = "Shoulders", sets = 3,
                 repRangeLow = 15, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Face_Pull"),
                 feel = "Back of the shoulders and upper back — the desk-posture antidote.",
@@ -270,7 +270,7 @@ object SeedData {
                 tip = "Use noticeably lighter weight than a normal curl — the overhand grip is much harder. Keep your wrists firm and straight."
             ),
             ExerciseTemplate(
-                name = "Triceps Dip Machine", category = "Arms", sets = 3,
+                name = "Triceps Dip Machine", category = "Triceps", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Dip_Machine"),
                 feel = "Back of the upper arms (triceps).",
@@ -282,7 +282,7 @@ object SeedData {
                 tip = "Keep your torso upright and elbows pointing back, not flaring out, to keep the work on your triceps."
             ),
             ExerciseTemplate(
-                name = "Cable Crunch", category = "Core", sets = 3,
+                name = "Cable Crunch", category = "Abs", sets = 3,
                 repRangeLow = 12, repRangeHigh = 15, isTimed = false,
                 imageURLs = dbImages("Cable_Crunch"),
                 feel = "The front of your stomach (the six-pack muscle) contracting.",

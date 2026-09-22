@@ -367,4 +367,27 @@
     <string name="language_persian">فارسی</string>
     <string name="language_note">زبان برنامه را بدون تغییر زبان گوشی عوض می‌کند.</string>
     <string name="language_system_settings">زبان را از تنظیمات سیستم → برنامه‌ها → Workout Plus → Language تغییر دهید.</string>
+    <string name="tab_exercises">حرکات</string>
+    <string name="library_all">همه</string>
+    <string name="library_search">جست‌وجوی حرکت</string>
+    <string name="library_add">حرکت جدید</string>
+    <string name="library_edit">ویرایش حرکت</string>
+    <string name="library_name_fa">نام (فارسی)</string>
+    <string name="library_name_en">نام (انگلیسی)</string>
+    <string name="library_note_fa">نکته (فارسی)</string>
+    <string name="library_note_en">نکته (انگلیسی)</string>
+    <string name="library_image">تصویر</string>
+    <string name="library_pick_gallery">از گالری</string>
+    <string name="library_pick_camera">دوربین</string>
+    <string name="library_no_image">هنوز تصویری نیست</string>
+    <string name="library_remove_image">حذف تصویر</string>
+    <string name="library_timed">زمانی (ثانیه)</string>
+    <string name="library_sets">ست</string>
+    <string name="library_rep_low">حداقل تکرار</string>
+    <string name="library_rep_high">حداکثر تکرار</string>
+    <string name="library_rest">استراحت (ثانیه)</string>
+    <string name="library_empty">حرکتی نیست</string>
+    <string name="library_category">دسته</string>
+    <string name="library_delete_confirm">این حرکت حذف شود؟</string>
+    <string name="library_name_required">نام لازم است</string>
 </resources>

@@ -1,49 +1,71 @@
 package com.workoutplus.app.domain.model
 
-/** Muscle-group tags are free text; synonyms are folded at display time. */
+/**
+ * Muscle-group tags. The catalogue was replaced by an explicit eight-group
+ * taxonomy: shoulders, chest, back, biceps, triceps, legs, abs, forearms.
+ * Tags from older plans/history are folded onto these at display time so the
+ * charts stay coherent without touching stored rows.
+ */
 object CategoryMap {
 
     val canonicalOrder = listOf(
-        "Legs", "Posterior Chain", "Calves",
-        "Chest", "Back", "Upper Back", "Shoulders",
-        "Arms", "Forearms", "Grip",
-        "Core", "Mobility", "Cardio"
+        "Shoulders", "Chest", "Back", "Biceps", "Triceps", "Legs", "Abs", "Forearms"
     )
 
     private val synonyms: Map<String, String> = buildMap {
+        // Shoulders (incl. rear delts / posture work)
+        put("shoulders", "Shoulders"); put("shoulder", "Shoulders")
+        put("delts", "Shoulders"); put("deltoid", "Shoulders"); put("deltoids", "Shoulders")
+        put("side delts", "Shoulders"); put("side delt", "Shoulders")
+        put("rear delts", "Shoulders"); put("rear delt", "Shoulders")
+        put("posture", "Shoulders")
+        // Chest
+        put("chest", "Chest"); put("pecs", "Chest"); put("pectorals", "Chest")
+        // Back
+        put("back", "Back"); put("lats", "Back"); put("lat", "Back")
+        put("upper back", "Back"); put("traps", "Back"); put("mid back", "Back")
+        // Legs (old posterior-chain / calf work lives here now)
         put("legs", "Legs"); put("leg", "Legs"); put("quads", "Legs")
         put("quadriceps", "Legs"); put("lower body", "Legs")
-        put("posterior chain", "Posterior Chain"); put("hamstrings", "Posterior Chain")
-        put("hamstring", "Posterior Chain"); put("glutes", "Posterior Chain")
-        put("glute", "Posterior Chain"); put("hinge", "Posterior Chain")
-        put("lower back", "Posterior Chain"); put("erectors", "Posterior Chain")
-        put("calves", "Calves"); put("calf", "Calves")
-        put("chest", "Chest"); put("pecs", "Chest"); put("pectorals", "Chest")
-        put("back", "Back"); put("lats", "Back"); put("lat", "Back")
-        put("upper back", "Upper Back"); put("posture", "Upper Back")
-        put("rear delts", "Upper Back"); put("rear delt", "Upper Back")
-        put("traps", "Upper Back")
-        put("shoulders", "Shoulders"); put("shoulder", "Shoulders")
-        put("delts", "Shoulders"); put("deltoids", "Shoulders")
-        put("side delts", "Shoulders"); put("side delt", "Shoulders")
-        put("arms", "Arms"); put("arm", "Arms"); put("biceps", "Arms")
-        put("bicep", "Arms"); put("triceps", "Arms"); put("tricep", "Arms")
+        put("posterior chain", "Legs"); put("hamstrings", "Legs")
+        put("hamstring", "Legs"); put("glutes", "Legs"); put("glute", "Legs")
+        put("hinge", "Legs"); put("lower back", "Legs"); put("erectors", "Legs")
+        put("calves", "Legs"); put("calf", "Legs")
+        // Abs
+        put("abs", "Abs"); put("core", "Abs"); put("abdominals", "Abs")
+        put("obliques", "Abs"); put("ab", "Abs")
+        // Forearms
         put("forearms", "Forearms"); put("forearm", "Forearms")
         put("wrists", "Forearms"); put("wrist", "Forearms")
-        put("grip", "Grip")
-        put("core", "Core"); put("abs", "Core"); put("abdominals", "Core")
-        put("obliques", "Core")
-        put("mobility", "Mobility"); put("stretching", "Mobility")
-        put("flexibility", "Mobility")
-        put("cardio", "Cardio"); put("conditioning", "Cardio"); put("zone 2", "Cardio")
+        put("grip", "Forearms")
+        // Biceps / Triceps explicit
+        put("biceps", "Biceps"); put("bicep", "Biceps")
+        put("triceps", "Triceps"); put("tricep", "Triceps")
     }
 
-    fun canonical(raw: String): String {
+    /**
+     * Folds a tag onto the canonical vocabulary. "Arms" is the one legacy tag
+     * that cannot be split by tag alone, so the exercise name decides when it
+     * is available.
+     */
+    fun canonical(raw: String, exerciseName: String? = null): String {
         val key = raw.trim().lowercase()
         if (key.isEmpty()) return "Other"
+        if (key == "arms" || key == "arm") return armsSplit(exerciseName)
         return synonyms[key] ?: raw.trim()
     }
 
+    /** Biceps vs triceps for a legacy "Arms" tag, by exercise name. */
+    fun armsSplit(exerciseName: String?): String {
+        val n = (exerciseName ?: "").lowercase()
+        val tricepsHints = listOf(
+            "tricep", "pushdown", "push down", "dip", "skull", "kickback",
+            "extension", "فرنچ", "پشت‌بازو", "پشت بازو", "دیپ"
+        )
+        return if (tricepsHints.any { n.contains(it) }) "Triceps" else "Biceps"
+    }
+
+    /** Every group that could appear, in a stable order. */
     fun chartDomain(present: List<String>): List<String> {
         val domain = canonicalOrder.toMutableList()
         present.sorted().forEach { tag -> if (tag !in domain) domain.add(tag) }
@@ -75,7 +97,7 @@ object CategoryMap {
         val planCategory = HashMap<String, String>()
         for (workout in plan.workouts) {
             for (exercise in workout.exercises) {
-                planCategory[exercise.name.lowercase()] = canonical(exercise.category)
+                planCategory[exercise.name.lowercase()] = canonical(exercise.category, exercise.name)
             }
         }
         val preview = RetagPreview()
@@ -85,7 +107,7 @@ object CategoryMap {
                 val current = entry.category
                 val planTag = planCategory[entry.exerciseName.lowercase()]
                 val fromPlan = planTag != null
-                val target = planTag ?: canonical(current)
+                val target = planTag ?: canonical(current, entry.exerciseName)
                 if (target == current) continue
                 if (fromPlan) preview.matchedByExercise++ else preview.normalisedOnly++
                 val line = "$current → $target"

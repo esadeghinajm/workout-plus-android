@@ -2,8 +2,11 @@ package com.workoutplus.app.di
 
 import android.content.Context
 import androidx.room.Room
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import com.workoutplus.app.data.local.WorkoutPlusDatabase
 import com.workoutplus.app.data.local.dao.BodyStatDao
+import com.workoutplus.app.data.local.dao.LibraryExerciseDao
 import com.workoutplus.app.data.local.dao.WorkoutSessionDao
 import dagger.Module
 import dagger.Provides
@@ -16,10 +19,26 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 object DatabaseModule {
 
+    private val MIGRATION_1_2 = object : Migration(1, 2) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `library_exercises` (" +
+                    "`id` TEXT NOT NULL, `category` TEXT NOT NULL, " +
+                    "`nameEn` TEXT, `nameFa` TEXT, `noteEn` TEXT, `noteFa` TEXT, " +
+                    "`imageURLs` TEXT NOT NULL, `localImage` TEXT, " +
+                    "`isTimed` INTEGER NOT NULL, `sets` INTEGER NOT NULL, " +
+                    "`repLow` INTEGER NOT NULL, `repHigh` INTEGER NOT NULL, " +
+                    "`restSeconds` INTEGER NOT NULL, `isCustom` INTEGER NOT NULL, " +
+                    "`seeded` INTEGER NOT NULL, PRIMARY KEY(`id`))"
+            )
+        }
+    }
+
     @Provides
     @Singleton
     fun provideDatabase(@ApplicationContext context: Context): WorkoutPlusDatabase =
         Room.databaseBuilder(context, WorkoutPlusDatabase::class.java, "workoutplus.db")
+            .addMigrations(MIGRATION_1_2)
             .fallbackToDestructiveMigration()
             .build()
 
@@ -28,4 +47,7 @@ object DatabaseModule {
 
     @Provides
     fun provideBodyStatDao(db: WorkoutPlusDatabase): BodyStatDao = db.bodyStatDao()
+
+    @Provides
+    fun provideLibraryExerciseDao(db: WorkoutPlusDatabase): LibraryExerciseDao = db.libraryExerciseDao()
 }

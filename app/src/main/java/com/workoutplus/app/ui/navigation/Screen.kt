@@ -4,6 +4,7 @@ import android.net.Uri
 
 sealed class Screen(val route: String) {
     data object Home : Screen("home")
+    data object Library : Screen("library")
     data object History : Screen("history")
     data object Progress : Screen("progress")
     data object Body : Screen("body")
@@ -24,5 +25,14 @@ sealed class Screen(val route: String) {
 
     data object SessionDetail : Screen("session/{sessionId}") {
         fun create(sessionId: String) = "session/${Uri.encode(sessionId)}"
+    }
+
+    data object LibraryDetail : Screen("library/{id}") {
+        fun create(id: String) = "library/${Uri.encode(id)}"
+    }
+
+    data object LibraryEdit : Screen("library_edit/{id}") {
+        fun create(id: String) = "library_edit/${Uri.encode(id)}"
+        const val NEW = "__new__"
     }
 }

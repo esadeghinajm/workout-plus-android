@@ -367,4 +367,27 @@
     <string name="language_persian">فارسی</string>
     <string name="language_note">Changes the app\'s language without changing the phone\'s.</string>
     <string name="language_system_settings">Change the language in System settings → Apps → Workout Plus → Language.</string>
+    <string name="tab_exercises">Exercises</string>
+    <string name="library_all">All</string>
+    <string name="library_search">Search exercises</string>
+    <string name="library_add">New exercise</string>
+    <string name="library_edit">Edit exercise</string>
+    <string name="library_name_fa">Name (Persian)</string>
+    <string name="library_name_en">Name (English)</string>
+    <string name="library_note_fa">Note (Persian)</string>
+    <string name="library_note_en">Note (English)</string>
+    <string name="library_image">Image</string>
+    <string name="library_pick_gallery">From gallery</string>
+    <string name="library_pick_camera">Camera</string>
+    <string name="library_no_image">No image yet</string>
+    <string name="library_remove_image">Remove image</string>
+    <string name="library_timed">Timed (seconds)</string>
+    <string name="library_sets">Sets</string>
+    <string name="library_rep_low">Min reps</string>
+    <string name="library_rep_high">Max reps</string>
+    <string name="library_rest">Rest (sec)</string>
+    <string name="library_empty">No exercises</string>
+    <string name="library_category">Category</string>
+    <string name="library_delete_confirm">Delete this exercise?</string>
+    <string name="library_name_required">A name is required</string>
 </resources>

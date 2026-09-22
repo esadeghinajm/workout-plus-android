@@ -115,7 +115,7 @@ fun ProgressScreen(
         computeWeekBars(sessions, window, volumeMetric)
     }
     val mixedVocabulary = remember(sessions) {
-        sessions.any { s -> s.workingSets.any { CategoryMap.canonical(it.category) != it.category } }
+        sessions.any { s -> s.workingSets.any { CategoryMap.canonical(it.category, it.exerciseName) != it.category } }
     }
     val stalls = remember(sessions, stats) { StallService.stalls(sessions, stats) }
 
@@ -317,7 +317,8 @@ private fun computeMuscleRows(
     sessions.filter { it.session.date >= start }.forEach { session ->
         session.workingSets.forEach { e ->
             val v = if (metric == VolumeMetric.SETS) 1.0 else if (e.resolvedIsAssisted) 0.0 else e.weightKg * e.reps
-            byCat[CategoryMap.canonical(e.category)] = (byCat[CategoryMap.canonical(e.category)] ?: 0.0) + v
+            val cat = CategoryMap.canonical(e.category, e.exerciseName)
+            byCat[cat] = (byCat[cat] ?: 0.0) + v
         }
     }
     return byCat.map { MuscleRow(it.key, it.value / window) }.sortedByDescending { it.perWeek }

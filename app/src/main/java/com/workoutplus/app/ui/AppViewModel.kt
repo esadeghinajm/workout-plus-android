@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.workoutplus.app.data.AppSettings
 import com.workoutplus.app.data.PlanStore
 import com.workoutplus.app.data.WorkoutEngine
+import com.workoutplus.app.data.toTemplate
 import com.workoutplus.app.data.engine.DraftSet
 import com.workoutplus.app.data.image.DiskImageCache
 import com.workoutplus.app.data.local.dao.BodyStatDao
@@ -31,6 +32,7 @@ class AppViewModel @Inject constructor(
     val planStore: PlanStore,
     val settings: AppSettings,
     val imageCache: DiskImageCache,
+    val library: com.workoutplus.app.data.ExerciseLibrary,
     private val sessionDao: WorkoutSessionDao,
     private val bodyStatDao: BodyStatDao,
 ) : ViewModel() {
@@ -45,6 +47,29 @@ class AppViewModel @Inject constructor(
 
     val bodyStats: StateFlow<List<BodyStat>> =
         bodyStatDao.observeAll().stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    val libraryExercises: StateFlow<List<com.workoutplus.app.data.local.entity.LibraryExercise>> =
+        library.exercises.stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    fun addLibraryExercise(item: com.workoutplus.app.data.local.entity.LibraryExercise) {
+        viewModelScope.launch { library.add(item) }
+    }
+
+    fun updateLibraryExercise(item: com.workoutplus.app.data.local.entity.LibraryExercise) {
+        viewModelScope.launch { library.update(item) }
+    }
+
+    fun deleteLibraryExercise(item: com.workoutplus.app.data.local.entity.LibraryExercise) {
+        viewModelScope.launch { library.delete(item) }
+    }
+
+    fun substituteWithLibrary(item: com.workoutplus.app.data.local.entity.LibraryExercise, slotID: String) {
+        engine.substitute(item.toTemplate(), slotID)
+    }
+
+    fun libraryExercise(id: String, onResult: (com.workoutplus.app.data.local.entity.LibraryExercise?) -> Unit) {
+        viewModelScope.launch { onResult(library.get(id)) }
+    }
 
     val activePlan: Plan get() = planStore.activePlan
 

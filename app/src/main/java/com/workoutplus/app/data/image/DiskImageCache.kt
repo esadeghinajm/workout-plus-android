@@ -47,6 +47,11 @@ class DiskImageCache @Inject constructor(@ApplicationContext private val context
 
     suspend fun image(url: String): Bitmap? {
         memory.get(url)?.let { return it }
+        if (url.startsWith("local:")) {
+            val bmp = com.workoutplus.app.data.PhotoStore.load(context, url.removePrefix("local:"))
+            if (bmp != null) memory.put(url, bmp)
+            return bmp
+        }
         bundledBitmap(url)?.let {
             memory.put(url, it)
             return it

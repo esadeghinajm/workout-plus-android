@@ -14,17 +14,13 @@ val Red40 = Color(0xFFB3261E)
 
 /** A stable colour per muscle-group tag, after folding synonyms. */
 fun categoryColor(raw: String): Color = when (CategoryMap.canonical(raw).lowercase()) {
-    "legs" -> Color(0xFF3F51B5)              // indigo
-    "back" -> Color(0xFF2196F3)              // blue
-    "chest" -> Color(0xFFF44336)             // red
-    "shoulders" -> Color(0xFFFF9800)         // orange
-    "arms" -> Color(0xFF9C27B0)              // purple
-    "core" -> Color(0xFF009688)              // teal
-    "posture", "upper back" -> Color(0xFF4CAF50) // green
-    "forearms" -> Color(0xFF795548)          // brown
-    "calves" -> Color(0xFF00BFA5)            // mint
-    "grip" -> Color(0xFF00BCD4)              // cyan
-    "mobility" -> Color(0xFFFFEB3B)          // yellow
-    "posterior chain" -> Color(0xFFE91E63)   // pink
-    else -> Color(0xFF9E9E9E)                // gray
+    "shoulders" -> Color(0xFFFF9800)   // orange
+    "chest" -> Color(0xFFF44336)       // red
+    "back" -> Color(0xFF2196F3)        // blue
+    "biceps" -> Color(0xFF9C27B0)      // purple
+    "triceps" -> Color(0xFF673AB7)     // deep purple
+    "legs" -> Color(0xFF3F51B5)        // indigo
+    "abs" -> Color(0xFF009688)         // teal
+    "forearms" -> Color(0xFF795548)    // brown
+    else -> Color(0xFF9E9E9E)          // gray
 }
