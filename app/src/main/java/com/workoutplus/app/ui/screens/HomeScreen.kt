@@ -18,6 +18,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.ArrowDownward
+import androidx.compose.material.icons.filled.DirectionsRun
 import androidx.compose.material.icons.filled.FitnessCenter
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.Settings
@@ -101,6 +102,9 @@ fun HomeScreen(
                         }) {
                             Icon(Icons.Filled.ArrowDownward, contentDescription = stringResource(R.string.download_images))
                         }
+                    }
+                    IconButton(onClick = { navController.navigate(Screen.Run.route) }) {
+                        Icon(Icons.Filled.DirectionsRun, contentDescription = stringResource(R.string.run_title))
                     }
                     IconButton(onClick = { navController.navigate(Screen.Settings.route) }) {
                         Icon(Icons.Filled.Settings, contentDescription = stringResource(R.string.settings))

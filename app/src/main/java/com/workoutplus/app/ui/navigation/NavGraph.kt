@@ -21,6 +21,7 @@ import com.workoutplus.app.ui.screens.LibraryScreen
 import com.workoutplus.app.ui.screens.PlansScreen
 import com.workoutplus.app.ui.screens.PlanBuilderScreen
 import com.workoutplus.app.ui.screens.ProgressScreen
+import com.workoutplus.app.ui.screens.RunScreen
 import com.workoutplus.app.ui.screens.SessionDetailScreen
 import com.workoutplus.app.ui.screens.SettingsScreen
 import com.workoutplus.app.ui.screens.WorkoutDetailScreen
@@ -132,6 +133,10 @@ fun NavGraph(
 
         composable(Screen.Body.route) {
             BodyScreen(appVm = appVm)
+        }
+
+        composable(Screen.Run.route) {
+            RunScreen(appVm = appVm, onBack = { navController.popBackStack() })
         }
 
         composable(Screen.Plans.route) {

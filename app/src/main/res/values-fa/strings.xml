@@ -407,4 +407,23 @@
     <string name="plan_edit_days">ویرایش روزها</string>
     <string name="plan_activate">فعال کن</string>
     <string name="plan_active">فعال</string>
+    <string name="run_title">دویدن</string>
+    <string name="run_start">شروع دویدن</string>
+    <string name="run_finish">پایان دویدن</string>
+    <string name="run_use_gps">استفاده از GPS</string>
+    <string name="run_distance">مسافت</string>
+    <string name="run_time">زمان</string>
+    <string name="run_pace">ضرباهنگ</string>
+    <string name="run_calories">کالری</string>
+    <string name="run_elevation">ارتفاع</string>
+    <string name="run_manual_distance">مسافت (متر)</string>
+    <string name="run_gps_unavailable">GPS خاموش است — زمان خودکار ثبت می‌شود. مسافت را دستی وارد کن.</string>
+    <string name="run_permission_denied">مجوز موقعیت داده نشد، پس GPS کار نمی‌کند. با این حال زمان ثبت می‌شود و می‌توانی مسافت را دستی وارد کنی.</string>
+    <string name="run_summary_title">خلاصه دویدن</string>
+    <string name="run_summary">در %1$s، %2$s دویدی و حدود %3$d کالری سوزاندی.</string>
+    <string name="run_runs">دویدن‌ها</string>
+    <string name="run_no_runs">هنوز دویدنی ثبت نشده</string>
+    <string name="run_no_weight">برای تخمین بهتر کالری، وزن را در «بدن» ثبت کن — فعلاً ۷۰ کیلوگرم فرض شده.</string>
+    <string name="run_in_progress">دویدن در جریان</string>
+    <string name="run_start_confirm">الان دویدن شروع شود؟</string>
 </resources>

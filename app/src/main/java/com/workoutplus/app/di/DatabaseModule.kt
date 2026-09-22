@@ -7,6 +7,7 @@ import androidx.sqlite.db.SupportSQLiteDatabase
 import com.workoutplus.app.data.local.WorkoutPlusDatabase
 import com.workoutplus.app.data.local.dao.BodyStatDao
 import com.workoutplus.app.data.local.dao.LibraryExerciseDao
+import com.workoutplus.app.data.local.dao.RunSessionDao
 import com.workoutplus.app.data.local.dao.WorkoutSessionDao
 import dagger.Module
 import dagger.Provides
@@ -34,11 +35,23 @@ object DatabaseModule {
         }
     }
 
+    private val MIGRATION_2_3 = object : Migration(2, 3) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `run_sessions` (" +
+                    "`id` TEXT NOT NULL, `startDate` INTEGER NOT NULL, `endDate` INTEGER NOT NULL, " +
+                    "`distanceMeters` REAL NOT NULL, `durationSec` INTEGER NOT NULL, " +
+                    "`elevationGainM` REAL NOT NULL, `calories` REAL NOT NULL, " +
+                    "`usedGps` INTEGER NOT NULL, `note` TEXT NOT NULL, PRIMARY KEY(`id`))"
+            )
+        }
+    }
+
     @Provides
     @Singleton
     fun provideDatabase(@ApplicationContext context: Context): WorkoutPlusDatabase =
         Room.databaseBuilder(context, WorkoutPlusDatabase::class.java, "workoutplus.db")
-            .addMigrations(MIGRATION_1_2)
+            .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
             .fallbackToDestructiveMigration()
             .build()
 
@@ -50,4 +63,7 @@ object DatabaseModule {
 
     @Provides
     fun provideLibraryExerciseDao(db: WorkoutPlusDatabase): LibraryExerciseDao = db.libraryExerciseDao()
+
+    @Provides
+    fun provideRunSessionDao(db: WorkoutPlusDatabase): RunSessionDao = db.runSessionDao()
 }

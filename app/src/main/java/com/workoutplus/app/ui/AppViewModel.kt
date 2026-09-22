@@ -33,8 +33,10 @@ class AppViewModel @Inject constructor(
     val settings: AppSettings,
     val imageCache: DiskImageCache,
     val library: com.workoutplus.app.data.ExerciseLibrary,
+    val runTracker: com.workoutplus.app.data.run.RunTracker,
     private val sessionDao: WorkoutSessionDao,
     private val bodyStatDao: BodyStatDao,
+    private val runDao: com.workoutplus.app.data.local.dao.RunSessionDao,
 ) : ViewModel() {
 
     val engineState = engine.state
@@ -69,6 +71,34 @@ class AppViewModel @Inject constructor(
 
     fun libraryExercise(id: String, onResult: (com.workoutplus.app.data.local.entity.LibraryExercise?) -> Unit) {
         viewModelScope.launch { onResult(library.get(id)) }
+    }
+
+    // MARK: Run
+
+    val runState = runTracker.state
+
+    val runs: StateFlow<List<com.workoutplus.app.data.local.entity.RunSession>> =
+        runDao.observeAll().stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    fun startRun(useGps: Boolean) {
+        val bw = bodyStats.value.firstOrNull { it.weightKg != null }?.weightKg
+        runTracker.start(useGps, bw, bw != null)
+    }
+
+    fun setManualDistance(meters: Double) = runTracker.setManualDistance(meters)
+
+    fun finishRun(onDone: (com.workoutplus.app.data.local.entity.RunSession?) -> Unit) {
+        val session = runTracker.finish()
+        if (session != null) {
+            viewModelScope.launch { runDao.insert(session) }
+        }
+        onDone(session)
+    }
+
+    fun cancelRun() = runTracker.cancel()
+
+    fun deleteRun(run: com.workoutplus.app.data.local.entity.RunSession) {
+        viewModelScope.launch { runDao.delete(run) }
     }
 
     val activePlan: Plan get() = planStore.activePlan

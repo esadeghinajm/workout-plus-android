@@ -407,4 +407,23 @@
     <string name="plan_edit_days">Edit days</string>
     <string name="plan_activate">Make active</string>
     <string name="plan_active">Active</string>
+    <string name="run_title">Run</string>
+    <string name="run_start">Start run</string>
+    <string name="run_finish">Finish run</string>
+    <string name="run_use_gps">Use GPS</string>
+    <string name="run_distance">Distance</string>
+    <string name="run_time">Time</string>
+    <string name="run_pace">Pace</string>
+    <string name="run_calories">Calories</string>
+    <string name="run_elevation">Elevation</string>
+    <string name="run_manual_distance">Distance (meters)</string>
+    <string name="run_gps_unavailable">GPS is off — Time is tracked automatically. Enter the distance manually below.</string>
+    <string name="run_permission_denied">Location permission was denied, so GPS won\'t run. You can still track time and enter the distance manually.</string>
+    <string name="run_summary_title">Run summary</string>
+    <string name="run_summary">In %1$s you ran %2$s and burned about %3$d kcal.</string>
+    <string name="run_runs">Runs</string>
+    <string name="run_no_runs">No runs yet</string>
+    <string name="run_no_weight">Add your weight in Body for a better calorie estimate — using 70 kg for now.</string>
+    <string name="run_in_progress">Run in progress</string>
+    <string name="run_start_confirm">Start a run now?</string>
 </resources>
